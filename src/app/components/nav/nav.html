@@ -1,0 +1,191 @@
+<nav class="rs-nav" [class.menu-open]="isMenuOpen()">
+  <div class="rs-nav__inner site-container">
+
+    <!-- ── Logo ── -->
+    <a routerLink="/" (click)="closeMobileNav()" class="rs-nav__logo">
+      RS Graphics
+    </a>
+
+    <!-- ── Desktop Links ── -->
+    <ul class="rs-nav__links">
+      <li>
+        <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{exact: true}"
+          class="rs-nav__link">Home</a>
+      </li>
+      <li>
+        <a routerLink="/" fragment="about" class="rs-nav__link">About</a>
+      </li>
+
+      <!-- Services trigger -->
+      <li class="rs-nav__services-trigger" (mouseenter)="onMenuEnter()" (mouseleave)="onMenuLeave()">
+        <a routerLink="/services" [queryParams]="{service: 'fleet'}" routerLinkActive="is-active"
+          class="rs-nav__link rs-nav__link--services" [class.is-active]="isMenuOpen()" (click)="isMenuOpen.set(false)">
+          Services
+          <svg class="rs-nav__chevron" [class.rotated]="isMenuOpen()" width="12" height="12" viewBox="0 0 12 12"
+            fill="none">
+            <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <!-- ═══════════════  MEGA MENU  ═══════════════ -->
+        <div class="rs-mega" [class.is-visible]="isMenuOpen()">
+
+          <!-- decorative top accent bar -->
+          <div class="rs-mega__topbar"></div>
+
+          <div class="rs-mega__body">
+
+            @for (cat of categories; track cat.id) {
+            <!-- Category column -->
+            <div class="rs-mega__col">
+
+              <!-- Column header -->
+              <div class="rs-mega__col-header">
+                <span class="rs-mega__col-num" [style.color]="cat.accentColor">{{ cat.num }}</span>
+                <span class="rs-mega__col-label">{{ cat.label }}</span>
+                <span class="rs-mega__col-line" [style.background]="cat.accentColor"></span>
+              </div>
+
+              <!-- Service list -->
+              <ul class="rs-mega__service-list">
+                @for (svc of cat.services; track svc.serviceId) {
+                <li class="rs-mega__service-item" (mouseenter)="hoveredService.set(svc)"
+                  (mouseleave)="hoveredService.set(null)" (click)="navigateToService(svc.serviceId)">
+
+                  <!-- Thumbnail -->
+                  <div class="rs-mega__thumb"
+                    [style.border-color]="hoveredService()?.serviceId === svc.serviceId ? cat.accentColor : 'transparent'">
+                    <img [src]="svc.image" [alt]="svc.name" loading="lazy" />
+                  </div>
+
+                  <!-- Label -->
+                  <div class="rs-mega__svc-info">
+                    <span class="rs-mega__svc-name">{{ svc.name }}</span>
+
+                  </div>
+
+                  <!-- Arrow -->
+                  <svg class="rs-mega__arrow" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <path d="M3 7H11M11 7L7.5 3.5M11 7L7.5 10.5" stroke="currentColor" stroke-width="1.4"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </li>
+                }
+              </ul>
+
+              <!-- View all link -->
+              <a class="rs-mega__view-all" routerLink="/services" [queryParams]="{service: cat.services[0].serviceId}"
+                [style.color]="cat.accentColor" (click)="isMenuOpen.set(false)">
+                View all →
+              </a>
+            </div>
+            }
+
+            <!-- ── Featured Preview Panel ── -->
+            <div class="rs-mega__preview">
+              @if (hoveredService()) {
+              <div class="rs-mega__preview-card rs-mega__preview-card--visible">
+                <div class="rs-mega__preview-img-wrap">
+                  <img [src]="hoveredService()!.image" [alt]="hoveredService()!.name" class="rs-mega__preview-img" />
+
+                </div>
+                <div class="rs-mega__preview-meta">
+                  <div class="rs-mega__preview-service">{{ hoveredService()!.name }}</div>
+
+                  <button class="rs-mega__preview-cta" (click)="navigateToService(hoveredService()!.serviceId)">
+                    See Service
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M2.5 6H9.5M9.5 6L6.5 3M9.5 6L6.5 9" stroke="currentColor" stroke-width="1.4"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              } @else {
+              <div class="rs-mega__preview-idle">
+                <div class="rs-mega__preview-idle-icon">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <rect x="2" y="2" width="28" height="28" rx="4" stroke="#F5C500" stroke-width="1.5"
+                      stroke-dasharray="4 3" />
+                    <path d="M10 22L16 10L22 22" stroke="#F5C500" stroke-width="1.5" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <circle cx="16" cy="17" r="1.5" fill="#F5C500" />
+                  </svg>
+                </div>
+                <p class="rs-mega__preview-idle-text">Hover a service<br />to preview work</p>
+              </div>
+              }
+            </div>
+
+          </div><!-- /body -->
+
+          <!-- Bottom CTA strip -->
+          <div class="rs-mega__footer">
+            <span class="rs-mega__footer-text">
+              Ready to transform your brand?
+            </span>
+            <a routerLink="/services" [queryParams]="{service: 'fleet'}" class="rs-mega__footer-cta"
+              (click)="isMenuOpen.set(false)">
+              Explore All Services
+            </a>
+            <a routerLink="/portfolio" class="rs-mega__footer-link" (click)="isMenuOpen.set(false)">
+              View Portfolio →
+            </a>
+          </div>
+
+        </div><!-- /mega -->
+      </li>
+
+      <li>
+        <a routerLink="/portfolio" routerLinkActive="is-active" class="rs-nav__link cursor-pointer">Projects</a>
+      </li>
+      <li>
+        <a routerLink="/" fragment="contact" class="rs-nav__link cursor-pointer">Contact</a>
+      </li>
+    </ul>
+
+    <!-- ── Desktop CTA ── -->
+    <a (click)="handleQuoteClick($event)" class="rs-nav__cta cursor-pointer">Get a Quote</a>
+
+    <!-- ── Mobile Hamburger ── -->
+    <button class="rs-nav__hamburger" [class.is-open]="isMobileNavOpen()" (click)="toggleMobileNav()"
+      aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- ── Mobile Nav Drawer ── -->
+  <div class="rs-mobile-nav" [class.is-open]="isMobileNavOpen()">
+    <nav class="rs-mobile-nav__inner">
+      <a routerLink="/" (click)="closeMobileNav()" class="rs-mobile-nav__link">
+        <span class="rs-mobile-nav__link-num">01</span>
+        Home
+      </a>
+      <a routerLink="/services" [queryParams]="{service: 'fleet'}" (click)="closeMobileNav()"
+        class="rs-mobile-nav__link">
+        <span class="rs-mobile-nav__link-num">02</span>
+        Services
+      </a>
+      <a routerLink="/portfolio" (click)="closeMobileNav()" class="rs-mobile-nav__link">
+        <span class="rs-mobile-nav__link-num">03</span>
+        Projects
+      </a>
+      <a routerLink="/" fragment="contact" (click)="closeMobileNav()" class="rs-mobile-nav__link">
+        <span class="rs-mobile-nav__link-num">04</span>
+        Contact
+      </a>
+    </nav>
+
+    <div class="rs-mobile-nav__footer">
+      <a (click)="handleQuoteClick($event)" class="rs-mobile-nav__cta cursor-pointer">
+        Get a Quote
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M3 7H11M11 7L7.5 3.5M11 7L7.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </a>
+      <p class="rs-mobile-nav__tagline">Every Surface Tells a Story</p>
+    </div>
+  </div>
+</nav>

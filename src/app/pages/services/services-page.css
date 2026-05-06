@@ -1,0 +1,91 @@
+:host {
+  display: block;
+}
+
+.page-container {
+  display: grid;
+  grid-template-columns: clamp(240px, 18vw, 300px) 1fr;
+  padding-top: 70px;
+  background: #141414;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  align-items: start;
+}
+
+.left-panel {
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  height: calc(100dvh - 95px);
+  position: sticky;
+  top: 70px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.right-panel {
+  position: relative;
+  background: var(--color-rs-black);
+  min-height: calc(100dvh - 95px);
+}
+
+#empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.empty-glyph {
+  font-family: var(--font-display);
+  font-size: 80px;
+  letter-spacing: 4px;
+  color: rgba(245, 197, 0, 0.1);
+}
+
+.empty-text {
+  font-family: var(--font-condensed);
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: 600;
+  opacity: 0.2;
+}
+
+.empty-hint {
+  font-family: var(--font-condensed);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.12;
+}
+
+@media (max-width: 1024px) {
+  .page-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Sidebar fills the full available height on mobile */
+  .left-panel {
+    height: calc(100dvh - 95px);
+    position: sticky;
+    top: 95px;
+    overflow: hidden;
+  }
+
+  /* Detail panel: hidden until a service is selected */
+  .right-panel {
+    display: none;
+  }
+
+  /* When a service IS selected: hide sidebar, show detail */
+  .page-container.show-detail .left-panel {
+    display: none;
+  }
+
+  .page-container.show-detail .right-panel {
+    display: block;
+    min-height: calc(100dvh - 95px);
+  }
+}

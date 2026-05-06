@@ -1,0 +1,30 @@
+<div class="left-header">
+  <div class="left-eyebrow">What we do</div>
+  <div class="left-title">Our<br><span class="text-rs-yellow">Services</span></div>
+</div>
+
+<div id="category-list">
+  @for (cat of categories; track cat.id) {
+    <div class="cat-block" [ngClass]="{'open': openCats.has(cat.id)}">
+      <div class="cat-header" (click)="toggleCat(cat.id)">
+        <div class="cat-num">{{ cat.num }}</div>
+        <div class="cat-name">{{ cat.label }}</div>
+        <div class="cat-arrow">&#9654;</div>
+      </div>
+      
+      <div class="service-rows">
+        @for (svc of cat.services; track svc.id) {
+          <div class="svc-row" [ngClass]="{'active': activeServiceId === svc.id}" (click)="onSelect(svc.id)">
+            <div class="svc-row-inner">
+              <span class="svc-name">{{ svc.name }}</span>
+              @if (svc.tag) {
+                <span class="svc-tag">{{ svc.tag }}</span>
+              }
+              <span class="svc-arrow">→</span>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  }
+</div>

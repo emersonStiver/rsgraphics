@@ -1,0 +1,87 @@
+<section id="contact" class="bg-rs-black py-[100px] px-6 md:px-12 border-t border-white/5" appScrollAnimate>
+  <div
+    class="inline-flex items-center gap-2.5 font-secondary text-rs-label tracking-[3px] text-rs-yellow uppercase font-bold mb-4 reveal">
+    <div class="w-6 h-0.5 bg-rs-yellow"></div>
+    Get In Touch
+  </div>
+  <h2 class="font-display text-[40px] md:text-[clamp(40px,6vw,72px)] leading-[0.95] tracking-[2px] uppercase mb-[60px] reveal delay-100">
+    Let's <span class="text-rs-yellow">Talk</span>
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-[120px] items-start">
+    <div class="flex flex-col gap-10">
+      <div class="reveal-left delay-200">
+        <div class="font-secondary text-rs-tiny tracking-[3px] text-rs-yellow uppercase font-bold mb-2">Call Us</div>
+        <div class="font-display text-[26px] md:text-[32px] font-bold tracking-[1px] text-white">(240) 889-0168</div>
+      </div>
+
+      <div class="reveal-left delay-300">
+        <div class="font-secondary text-rs-tiny tracking-[3px] text-rs-yellow uppercase font-bold mb-2">Email</div>
+        <div class="font-display text-[26px] md:text-[32px] font-bold tracking-[1px] text-white uppercase">
+          rscorporation.us@gmail.com</div>
+      </div>
+      <div class="reveal-left delay-400">
+        <div class="font-secondary text-rs-tiny tracking-[3px] text-rs-yellow uppercase font-bold mb-2">Location</div>
+        <div class="font-display text-[26px] md:text-[32px] font-bold tracking-[1px] text-white uppercase">DMV
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-6 relative">
+      @if (!submitted) {
+      <div class="flex flex-col gap-2 reveal-right delay-200">
+        <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Your
+          Name</label>
+        <input #nameInput [ngClass]="{'!border-red-500': formError && !nameInput.value}"
+          class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20"
+          type="text" placeholder="John Smith">
+      </div>
+      <div class="flex flex-col gap-2 reveal-right delay-300">
+        <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Email</label>
+        <input #emailInput [ngClass]="{'!border-red-500': formError && !emailInput.value}"
+          class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20"
+          type="email" placeholder="john@company.com">
+      </div>
+      <div class="flex flex-col gap-2 reveal-right delay-400">
+        <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Service
+          Needed</label>
+        <select #serviceInput
+          class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 appearance-none cursor-pointer"
+          style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2210%22 height=%226%22%3E%3Cpath d=%22M0 0l5 6 5-6z%22 fill=%22%23F5C500%22/%3E%3C/svg%3E'); background-repeat: no-repeat; background-position: right 20px center;">
+          <option value="" disabled selected>Select a service...</option>
+          @for (cat of categories; track cat.id) {
+          <optgroup [label]="cat.label">
+            @for (svc of cat.services; track svc.id) {
+            <option [value]="svc.id">{{ svc.name }}</option>
+            }
+          </optgroup>
+          }
+        </select>
+      </div>
+      <div class="flex flex-col gap-2 reveal-right delay-500">
+        <label
+          class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Message</label>
+        <textarea #messageInput [ngClass]="{'!border-red-500': formError && !messageInput.value}"
+          class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20 resize-y min-h-[140px]"
+          placeholder="Tell us about your project..."></textarea>
+      </div>
+      <button [disabled]="loading"
+        (click)="submitForm($event, nameInput.value, emailInput.value, serviceInput.value, messageInput.value)"
+        class="bg-rs-yellow text-rs-black py-5 px-8 border-none cursor-pointer font-secondary text-rs-ui tracking-[3px] font-bold uppercase hover:bg-white hover:-translate-y-0.5 transition-all duration-300 mt-4 disabled:opacity-70 disabled:hover:translate-y-0 reveal-right delay-700"
+        style="clip-path: polygon(15px 0%, 100% 0%, calc(100% - 15px) 100%, 0% 100%);">
+        {{ loading ? 'Sending...' : 'Send Message →' }}
+      </button>
+      } @else {
+      <div
+        class="absolute inset-0 bg-rs-gray border border-white/10 flex flex-col items-center justify-center text-center p-8 animate-[fadeIn_0.5s_ease-out]">
+        <div
+          class="w-16 h-16 rounded-full bg-rs-yellow flex items-center justify-center text-rs-black text-3xl mb-6 shadow-[0_0_20px_rgba(245,197,0,0.3)]">
+          ✔</div>
+        <div class="font-display text-3xl text-white tracking-[1px] mb-3">Request Sent!</div>
+        <div class="font-secondary text-rs-meta text-white/70 leading-relaxed font-semibold">We've received your inquiry
+          and will be in touch within one business day.</div>
+      </div>
+      }
+    </div>
+  </div>
+</section>

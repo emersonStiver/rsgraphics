@@ -1,0 +1,48 @@
+<div class="site-container mt-[73px] flex flex-col min-h-[calc(100vh-95px)] bg-[#0a0a0a] text-[#f5f0e8] relative z-0">
+
+  <!-- Full-width Hero -->
+  <app-portfolio-hero [meta]="db.meta" [totalProjects]="db.projects.length"></app-portfolio-hero>
+
+  <!-- Content Grid: Sidebar + Main Content -->
+  <div class="flex flex-col lg:grid lg:grid-cols-[clamp(240px,18vw,300px)_1fr] flex-1">
+
+    <!-- Sidebar Column -->
+    <div
+      class="border-b lg:border-b-0 lg:border-r border-white/5 overflow-y-auto bg-[#141414] rs-scrollbar lg:sticky lg:top-[95px] lg:h-[calc(100vh-95px)] w-full">
+      <app-portfolio-sidebar [categories]="db.categories" [projects]="db.projects" [meta]="db.meta"
+        [activeFilter]="activeFilter" (filterSelect)="handleFilter($event)"></app-portfolio-sidebar>
+    </div>
+
+    <!-- Main Content Column -->
+    <div class="relative w-full min-h-full bg-[#0a0a0a]">
+      <!-- View Header -->
+      <div
+        class="px-6 lg:px-10 py-6 lg:py-7 border-b border-white/5 flex flex-wrap items-end justify-between bg-[#0a0a0a]">
+        <div>
+          <div class="font-secondary text-rs-ui tracking-[3px] uppercase text-[#F5C500]/80 font-bold mb-1.5">{{ viewPath
+            }}</div>
+          <div class="font-display text-3xl lg:text-[34px] tracking-[2px] leading-none">{{ viewTitle }}</div>
+        </div>
+        <div class="flex items-center gap-4 mt-2 sm:mt-0">
+          <div class="font-secondary text-rs-meta tracking-[1px] uppercase opacity-75">{{ filteredProjects.length }}
+            project{{ filteredProjects.length !== 1 ? 's' : '' }}</div>
+          <button
+            class="font-secondary text-rs-ui tracking-[1.5px] uppercase opacity-75 cursor-pointer flex items-center gap-1.5 transition-opacity hover:opacity-100 hover:text-[#F5C500] bg-transparent border-none text-white focus:outline-none"
+            (click)="toggleGrid()">
+            {{ gridLarge ? '⊟ Compact' : '⊞ Grid' }}
+          </button>
+        </div>
+      </div>
+
+      <app-portfolio-grid [projects]="filteredProjects" [gridLarge]="gridLarge"
+        (openProject)="handleOpenProject($event)"></app-portfolio-grid>
+    </div>
+
+  </div>
+
+</div>
+
+@if (activeProject) {
+<app-portfolio-detail [project]="activeProject" [categories]="db.categories"
+  (closeOverlay)="handleCloseProject()"></app-portfolio-detail>
+}

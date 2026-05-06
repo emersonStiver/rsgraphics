@@ -1,0 +1,139 @@
+<div class="d-hero">
+  <!-- Mobile back bar: only visible below 1024px -->
+  <button class="btn-back-mobile" (click)="onGoBack()">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    All Services
+  </button>
+
+  <div class="d-hero-bg" [style.background]="service.heroColor"></div>
+  <div class="d-hero-pattern"></div>
+  <div class="d-hero-num" [style.color]="service.heroTextDark ? 'rgba(0,0,0,0.1)' : 'rgba(255,255,255,0.06)'">{{
+    service.heroNum }}</div>
+  <div class="d-hero-eyebrow" [style.color]="service.heroTextDark ? 'rgba(10,10,10,0.6)' : 'rgba(245,240,232,0.65)'">{{
+    service.catTag }}</div>
+  <div class="d-hero-title" [style.color]="service.heroTextDark ? '#0a0a0a' : '#f5f0e8'">{{ service.name }}</div>
+
+
+</div>
+
+<div class="d-body">
+  <div class="d-stats">
+    @for (s of service.stats; track s.lbl; let isLast = $last) {
+    <div class="d-stat">
+      <div class="d-stat-val">{{ s.val }}</div>
+      <div class="d-stat-lbl">{{ s.lbl }}</div>
+    </div>
+    @if (!isLast) {
+    <div class="hiw-divider"></div>
+    }
+    }
+  </div>
+
+  <p class="d-desc">{{ service.description }}</p>
+
+  <div>
+    <div class="d-features-lbl">What's Included</div>
+    <div class="d-features-grid">
+      @for (f of service.features; track f) {
+      <div class="d-feat">{{ f }}</div>
+      }
+    </div>
+  </div>
+
+  <!-- How It Works Section -->
+  <div class="how-it-works" style="margin-top: 16px; margin-bottom: 30px;">
+    <div class="d-features-lbl" style="margin-bottom: 20px;">How It Works</div>
+    <div class="hiw-strip">
+      <div class="hiw-step">
+        <div class="hiw-icon">01</div>
+        <div class="hiw-info">
+          <div class="hiw-title">Consult</div>
+          <div class="hiw-desc">Measurement & free quote</div>
+        </div>
+      </div>
+      <div class="hiw-divider"></div>
+      <div class="hiw-step">
+        <div class="hiw-icon">02</div>
+        <div class="hiw-info">
+          <div class="hiw-title">Design & Print</div>
+          <div class="hiw-desc">Mockups & premium materials</div>
+        </div>
+      </div>
+      <div class="hiw-divider"></div>
+      <div class="hiw-step">
+        <div class="hiw-icon">03</div>
+        <div class="hiw-info">
+          <div class="hiw-title">Install</div>
+          <div class="hiw-desc">Expert certified application</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="d-features-lbl">Project Gallery</div>
+    <div class="collage-grid">
+      @for (img of paginatedImages; track img.src; let i = $index) {
+      <div class="collage-item collage-standard">
+        <img [ngSrc]="img.src" [alt]="img.caption" fill (load)="onImageLoad($event)">
+        <!--
+        <div class="collage-overlay">
+          <div class="collage-caption">{{ img.caption }}</div>
+          @if (img.projectId) {
+          <div class="collage-tag">Portfolio Project</div>
+          }
+        </div>
+        -->
+      </div>
+      }
+    </div>
+
+    @if (galleryImages.length > pageSize) {
+    <div class="gallery-nav">
+      <button (click)="prevGallerySet()" class="nav-btn" aria-label="Previous set">
+        <span class="nav-icon">←</span>
+        <span>Previous</span>
+      </button>
+      <div class="nav-dots">
+        @for (dot of [].constructor(totalPages); track $index) {
+        <div class="nav-dot" [class.active]="currentPage === ($index + 1)"></div>
+        }
+      </div>
+      <button (click)="nextGallerySet()" class="nav-btn" aria-label="Next set">
+        <span>Next</span>
+        <span class="nav-icon">→</span>
+      </button>
+    </div>
+    }
+  </div>
+
+  <div style="margin-top: 12px;">
+    <div class="d-features-lbl">Frequently Asked Questions</div>
+    <div class="d-faqs">
+      @for (faq of service.faqs; track $index) {
+      <div class="d-faq-item" [class.open]="activeFaqIndex === $index">
+        <button class="d-faq-q" (click)="toggleFaq($index)">
+          {{ faq.q }}
+          <span class="d-faq-icon">+</span>
+        </button>
+        <div class="d-faq-a">
+          <div class="d-faq-a-inner">{{ faq.a }}</div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+
+  <!-- Floating CTA Button -->
+  <button class="floating-cta" (click)="onOpenModal()">
+    <span class="floating-cta-text">{{ service.ctaLabel }}</span>
+    <div class="floating-cta-icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </div>
+  </button>
+</div>

@@ -1,0 +1,1520 @@
+{
+  "categories": [
+    {
+      "id": "vehicles",
+      "num": "01",
+      "label": "Vehicles",
+      "services": [
+        {
+          "id": "fleet",
+          "name": "Fleet Wraps",
+          "tag": "Popular",
+          "heroColor": "#F5C500",
+          "heroTextDark": true,
+          "catTag": "Vehicles · High Volume",
+          "heroNum": "01",
+          "stats": [
+            {
+              "val": "1–200+",
+              "lbl": "Vehicles per project"
+            },
+            {
+              "val": "5–7 yr",
+              "lbl": "Wrap lifespan"
+            }
+          ],
+          "description": "Transform your entire fleet into a moving billboard. We handle design, print, and installation for any fleet size — from 2 vans to 200 box trucks — with consistent brand quality across every unit.",
+          "features": [
+            "Design consultation",
+            "Premium cast vinyl",
+            "Wide-format print",
+            "Full installation",
+            "Lamination coat",
+            "Workmanship warranty"
+          ],
+          "images": [
+            {
+              "src": "/service-images/fleet/photo-1.webp",
+              "caption": "Fleet Wraps Example 1"
+            },
+            {
+              "src": "/service-images/fleet/photo-2.webp",
+              "caption": "Fleet Wraps Example 2"
+            },
+            {
+              "src": "/service-images/fleet/photo-3.webp",
+              "caption": "Fleet Wraps Example 3"
+            }
+          ],
+          "ctaLabel": "Plan My Fleet",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Fleet Wraps typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Fleet Wraps?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Fleet Wraps?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Fleet Wraps be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Fleet Wraps after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "foodtruck",
+          "name": "Food Trucks",
+          "tag": "",
+          "heroColor": "#cc3300",
+          "heroTextDark": false,
+          "catTag": "Vehicles · Specialty",
+          "heroNum": "02",
+          "stats": [
+            {
+              "val": "Full Wrap",
+              "lbl": "360° coverage"
+            },
+            {
+              "val": "3M / Avery",
+              "lbl": "Premium vinyl brands"
+            }
+          ],
+          "description": "Make your food truck impossible to miss. Bold, food-safe vinyl wraps that handle heat, grease, and daily outdoor exposure — designed to draw crowds and build brand recognition on every block.",
+          "features": [
+            "Heat-resistant vinyl",
+            "Food-safe materials",
+            "Custom menu panels",
+            "Brand identity design",
+            "Side + rear coverage",
+            "Removable options"
+          ],
+          "images": [
+            {
+              "src": "/service-images/foodtruck/photo-1.webp",
+              "caption": "Food Trucks Example 1"
+            },
+            {
+              "src": "/service-images/foodtruck/photo-2.webp",
+              "caption": "Food Trucks Example 2"
+            },
+            {
+              "src": "/service-images/foodtruck/photo-3.webp",
+              "caption": "Food Trucks Example 3"
+            }
+          ],
+          "ctaLabel": "Wrap My Truck",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Food Trucks typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Food Trucks?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Food Trucks?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Food Trucks be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Food Trucks after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "vans",
+          "name": "Vans & Cargo",
+          "tag": "",
+          "heroColor": "#1a1a2e",
+          "heroTextDark": false,
+          "catTag": "Vehicles · Full Coverage",
+          "heroNum": "03",
+          "stats": [
+            {
+              "val": "Full / Partial",
+              "lbl": "Coverage options"
+            },
+            {
+              "val": "Sprinter+",
+              "lbl": "All van types"
+            }
+          ],
+          "description": "Professional full and partial wraps for cargo vans, sprinters and commercial vehicles. Your brand on every delivery — reaching thousands of impressions daily with zero recurring cost.",
+          "features": [
+            "Full & partial wraps",
+            "Sprinter specialty",
+            "DOT number placement",
+            "Cargo van standard",
+            "Perforated rear window",
+            "Quick turnaround"
+          ],
+          "images": [
+            {
+              "src": "/service-images/vans/photo-1.webp",
+              "caption": "Vans & Cargo Example 1"
+            },
+            {
+              "src": "/service-images/vans/photo-2.webp",
+              "caption": "Vans & Cargo Example 2"
+            },
+            {
+              "src": "/service-images/vans/photo-3.webp",
+              "caption": "Vans & Cargo Example 3"
+            }
+          ],
+          "ctaLabel": "Get Van Quote",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Vans & Cargo typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Vans & Cargo?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Vans & Cargo?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Vans & Cargo be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Vans & Cargo after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "trailers",
+          "name": "Trailers",
+          "tag": "",
+          "heroColor": "#2d1b00",
+          "heroTextDark": false,
+          "catTag": "Vehicles · Large Format",
+          "heroNum": "04",
+          "stats": [
+            {
+              "val": "53 ft",
+              "lbl": "Max trailer length"
+            },
+            {
+              "val": "Highway",
+              "lbl": "Grade materials"
+            }
+          ],
+          "description": "Large-format trailer wraps for maximum road presence. We handle full-size semi trailers, car haulers and utility trailers — turning every mile into brand exposure.",
+          "features": [
+            "Semi-trailer full wrap",
+            "Car hauler graphics",
+            "Utility trailer wraps",
+            "Seamless panel joins",
+            "UV-resistant inks",
+            "Highway-grade vinyl"
+          ],
+          "images": [
+            {
+              "src": "/service-images/trailers/photo-1.webp",
+              "caption": "Trailers Example 1"
+            },
+            {
+              "src": "/service-images/trailers/photo-2.webp",
+              "caption": "Trailers Example 2"
+            },
+            {
+              "src": "/service-images/trailers/photo-3.webp",
+              "caption": "Trailers Example 3"
+            }
+          ],
+          "ctaLabel": "Quote Trailer Wrap",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Trailers typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Trailers?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Trailers?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Trailers be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Trailers after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "boxtruck",
+          "name": "Box Trucks",
+          "tag": "",
+          "heroColor": "#0a2a0a",
+          "heroTextDark": false,
+          "catTag": "Vehicles · Commercial",
+          "heroNum": "05",
+          "stats": [
+            {
+              "val": "Cab + Box",
+              "lbl": "Full coverage"
+            },
+            {
+              "val": "Flatbed+",
+              "lbl": "All configurations"
+            }
+          ],
+          "description": "Full commercial box truck wraps — cab and box — with seamless graphics that survive daily commercial use. Fleet-consistent or one-off statement pieces.",
+          "features": [
+            "Cab-to-box continuity",
+            "Custom side panels",
+            "Rear door graphics",
+            "Reflective striping",
+            "DOT compliance ready",
+            "Removal & re-wrap"
+          ],
+          "images": [
+            {
+              "src": "/service-images/boxtruck/photo-1.webp",
+              "caption": "Box Trucks Example 1"
+            },
+            {
+              "src": "/service-images/boxtruck/photo-2.webp",
+              "caption": "Box Trucks Example 2"
+            },
+            {
+              "src": "/service-images/boxtruck/photo-3.jpg",
+              "caption": "Box Trucks Example 3"
+            }
+          ],
+          "ctaLabel": "Wrap My Box Truck",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Box Trucks typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Box Trucks?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Box Trucks?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Box Trucks be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Box Trucks after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "lettering",
+          "name": "Car Lettering",
+          "tag": "",
+          "heroColor": "#0d1a2e",
+          "heroTextDark": false,
+          "catTag": "Vehicles · Lettering",
+          "heroNum": "06",
+          "stats": [
+            {
+              "val": "Cut Vinyl",
+              "lbl": "Precision die-cut"
+            },
+            {
+              "val": "10+ yr",
+              "lbl": "Outdoor durability"
+            }
+          ],
+          "description": "Precision cut vinyl lettering for business names, phone numbers, websites and DOT numbers. Clean, professional and durable — a cost-effective solution with maximum impact.",
+          "features": [
+            "Any font, any color",
+            "DOT regulation sizing",
+            "Phone & URL lettering",
+            "Logo cutouts",
+            "Reflective options",
+            "Simple removal"
+          ],
+          "images": [
+            {
+              "src": "/service-images/lettering/photo-1.webp",
+              "caption": "Car Lettering Example 1"
+            },
+            {
+              "src": "/service-images/lettering/photo-2.webp",
+              "caption": "Car Lettering Example 2"
+            },
+            {
+              "src": "/service-images/lettering/photo-3.webp",
+              "caption": "Car Lettering Example 3"
+            }
+          ],
+          "ctaLabel": "Get Lettering Quote",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Car Lettering typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Car Lettering?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Car Lettering?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Car Lettering be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Car Lettering after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "colorchange",
+          "name": "Color Change",
+          "tag": "Hot",
+          "heroColor": "#1a0a2e",
+          "heroTextDark": false,
+          "catTag": "Vehicles · Aesthetics",
+          "heroNum": "07",
+          "stats": [
+            {
+              "val": "50+",
+              "lbl": "Premium vinyl colors"
+            },
+            {
+              "val": "Matte · Satin · Gloss",
+              "lbl": "Finish types"
+            }
+          ],
+          "description": "Transform your vehicle's look without permanent paint. Satin, matte, gloss, chrome, and specialty finishes — applied with precision and removable on demand. Protect the factory paint underneath.",
+          "features": [
+            "Paint protection layer",
+            "Matte & satin finishes",
+            "Chrome & specialty films",
+            "Color-matched accents",
+            "Reversible application",
+            "OEM paint protected"
+          ],
+          "images": [
+            {
+              "src": "/service-images/colorchange/photo-1.webp",
+              "caption": "Color Change Wraps Example 1"
+            },
+            {
+              "src": "/service-images/colorchange/photo-2.webp",
+              "caption": "Color Change Wraps Example 2"
+            },
+            {
+              "src": "/service-images/colorchange/photo-3.webp",
+              "caption": "Color Change Wraps Example 3"
+            }
+          ],
+          "ctaLabel": "Change My Color",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Color Change Wraps typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Color Change Wraps?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Color Change Wraps?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Color Change Wraps be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Color Change Wraps after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "num": "02",
+      "label": "Facilities",
+      "services": [
+        {
+          "id": "wallgraphics",
+          "name": "Wall Graphics",
+          "tag": "",
+          "heroColor": "#1a1aff",
+          "heroTextDark": false,
+          "catTag": "Facilities · Interior Branding",
+          "heroNum": "08",
+          "stats": [
+            {
+              "val": "Any size",
+              "lbl": "Floor-to-ceiling capable"
+            },
+            {
+              "val": "1–2 day",
+              "lbl": "Install time"
+            }
+          ],
+          "description": "Turn blank walls into brand experiences. From lobby murals to full office environments, we design and install wall graphics that tell your story at scale.",
+          "features": [
+            "Site measurement",
+            "Custom artwork",
+            "Seamless tiling",
+            "Indoor vinyl grade",
+            "Bubble-free install",
+            "Easy removal"
+          ],
+          "images": [
+            {
+              "src": "/service-images/wallgraphics/photo-1.webp",
+              "caption": "Wall Graphics Example 1"
+            },
+            {
+              "src": "/service-images/wallgraphics/photo-2.webp",
+              "caption": "Wall Graphics Example 2"
+            },
+            {
+              "src": "/service-images/wallgraphics/photo-3.webp",
+              "caption": "Wall Graphics Example 3"
+            }
+          ],
+          "ctaLabel": "Plan Wall Project",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Wall Graphics typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Wall Graphics?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Wall Graphics?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Wall Graphics be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Wall Graphics after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "barricade",
+          "name": "Barricade Graphics",
+          "tag": "",
+          "heroColor": "#1a0a00",
+          "heroTextDark": false,
+          "catTag": "Facilities · Construction",
+          "heroNum": "09",
+          "stats": [
+            {
+              "val": "Outdoor",
+              "lbl": "Weather-resistant"
+            },
+            {
+              "val": "Any length",
+              "lbl": "Site-spanning coverage"
+            }
+          ],
+          "description": "Branded construction barricade and fence wrap graphics. Turn job sites into brand showcases with durable outdoor materials that withstand the elements.",
+          "features": [
+            "Outdoor-grade vinyl",
+            "Mesh wind-resistant",
+            "Full fence wraps",
+            "Hoarding panels",
+            "UV-fast inks",
+            "Fast install strips"
+          ],
+          "images": [
+            {
+              "src": "/service-images/barricade/photo-1.webp",
+              "caption": "Barricade Graphics Example 1"
+            },
+            {
+              "src": "/service-images/barricade/photo-2.webp",
+              "caption": "Barricade Graphics Example 2"
+            },
+            {
+              "src": "/service-images/barricade/photo-3.webp",
+              "caption": "Barricade Graphics Example 3"
+            }
+          ],
+          "ctaLabel": "Get Site Quote",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Barricade Graphics typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Barricade Graphics?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Barricade Graphics?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Barricade Graphics be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Barricade Graphics after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "windowfilm",
+          "name": "Window Film",
+          "tag": "New",
+          "heroColor": "#0d3d5c",
+          "heroTextDark": false,
+          "catTag": "Facilities · Privacy",
+          "heroNum": "10",
+          "stats": [
+            {
+              "val": "UV Block",
+              "lbl": "Solar protection"
+            },
+            {
+              "val": "Frosted / Tint / Mirror",
+              "lbl": "Film types"
+            }
+          ],
+          "description": "Professional window film for offices, storefronts, and facilities. Reduce glare, add privacy, cut energy costs, and enhance aesthetics — all with precision installation.",
+          "features": [
+            "Frosted privacy film",
+            "Solar tint film",
+            "Mirror / one-way",
+            "Safety / security film",
+            "Decorative patterns",
+            "Custom cut shapes"
+          ],
+          "images": [
+            {
+              "src": "/service-images/windowfilm/photo-1.webp",
+              "caption": "Window Film Example 1"
+            },
+            {
+              "src": "/service-images/windowfilm/photo-2.webp",
+              "caption": "Window Film Example 2"
+            },
+            {
+              "src": "/service-images/windowfilm/photo-3.webp",
+              "caption": "Window Film Example 3"
+            }
+          ],
+          "ctaLabel": "Get Window Quote",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Window Film typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Window Film?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Window Film?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Window Film be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Window Film after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "windowgraphics",
+          "name": "Window Graphics",
+          "tag": "",
+          "heroColor": "#003322",
+          "heroTextDark": false,
+          "catTag": "Facilities · Storefront",
+          "heroNum": "11",
+          "stats": [
+            {
+              "val": "Perforated",
+              "lbl": "See-through options"
+            },
+            {
+              "val": "Full-color",
+              "lbl": "Vivid print quality"
+            }
+          ],
+          "description": "Custom printed window graphics for storefronts, offices and retail. Perforated, full-color, and cut designs that attract attention from the street while maintaining interior sightlines.",
+          "features": [
+            "Perforated vinyl",
+            "Full-color print",
+            "Cut lettering & logos",
+            "Storefront graphics",
+            "Interior-facing graphics",
+            "Seasonal swap-outs"
+          ],
+          "images": [
+            {
+              "src": "/service-images/windowgraphics/photo-1.webp",
+              "caption": "Window Graphics Example 1"
+            },
+            {
+              "src": "/service-images/windowgraphics/photo-2.webp",
+              "caption": "Window Graphics Example 2"
+            },
+            {
+              "src": "/service-images/windowgraphics/photo-3.webp",
+              "caption": "Window Graphics Example 3"
+            }
+          ],
+          "ctaLabel": "Design My Windows",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Window Graphics typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Window Graphics?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Window Graphics?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Window Graphics be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Window Graphics after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "name": "Floor Graphics",
+          "tag": "",
+          "heroColor": "#1a0a1a",
+          "heroTextDark": false,
+          "catTag": "Facilities · Floor",
+          "heroNum": "12",
+          "stats": [
+            {
+              "val": "Slip-Resistant",
+              "lbl": "Safety certified"
+            },
+            {
+              "val": "High-Traffic",
+              "lbl": "Durable laminate"
+            }
+          ],
+          "description": "Slip-resistant floor graphics for retail, events and wayfinding. High-impact visuals under foot — designed to last through heavy foot traffic while keeping your space safe.",
+          "features": [
+            "Slip-resistant surface",
+            "Event floor wraps",
+            "Retail aisle branding",
+            "Directional arrows",
+            "Social distance markers",
+            "Easy clean surface"
+          ],
+          "images": [
+            {
+              "src": "/service-images/floor/photo-1.webp",
+              "caption": "Floor Graphics Example 1"
+            },
+            {
+              "src": "/service-images/floor/photo-2.webp",
+              "caption": "Floor Graphics Example 2"
+            },
+            {
+              "src": "/service-images/floor/photo-3.webp",
+              "caption": "Floor Graphics Example 3"
+            }
+          ],
+          "ctaLabel": "Quote Floor Graphics",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Floor Graphics typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Floor Graphics?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Floor Graphics?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Floor Graphics be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Floor Graphics after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "dimensional",
+          "name": "Dimensional Lettering",
+          "tag": "",
+          "heroColor": "#0a0a0a",
+          "heroTextDark": false,
+          "catTag": "Facilities · 3D Signage",
+          "heroNum": "13",
+          "stats": [
+            {
+              "val": "Acrylic / Metal",
+              "lbl": "Material options"
+            },
+            {
+              "val": "3D Depth",
+              "lbl": "Raised letter effect"
+            }
+          ],
+          "description": "Raised acrylic, foam and metal dimensional lettering for lobbies, storefronts and interior brand environments. Letters that cast shadows and command attention.",
+          "features": [
+            "Acrylic cut letters",
+            "Brushed metal finish",
+            "Foam core letters",
+            "Backlit halo glow",
+            "Painted custom colors",
+            "Wall mount hardware"
+          ],
+          "images": [
+            {
+              "src": "/service-images/dimensional/photo-1.webp",
+              "caption": "Dimensional Lettering Example 1"
+            },
+            {
+              "src": "/service-images/dimensional/photo-2.webp",
+              "caption": "Dimensional Lettering Example 2"
+            },
+            {
+              "src": "/service-images/dimensional/photo-3.webp",
+              "caption": "Dimensional Lettering Example 3"
+            }
+          ],
+          "ctaLabel": "Design My Letters",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Dimensional Lettering typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Dimensional Lettering?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Dimensional Lettering?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Dimensional Lettering be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Dimensional Lettering after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "decals",
+          "name": "Decals",
+          "tag": "",
+          "heroColor": "#0a1a0a",
+          "heroTextDark": false,
+          "catTag": "Facilities · Accent",
+          "heroNum": "14",
+          "stats": [
+            {
+              "val": "Any Shape",
+              "lbl": "Precision die-cut"
+            },
+            {
+              "val": "Indoor / Out",
+              "lbl": "All surface types"
+            }
+          ],
+          "description": "Custom cut and printed decals for walls, windows, products and vehicles. Precision cut in any shape, any size — from small product labels to large-format wall decals.",
+          "features": [
+            "Die-cut any shape",
+            "Printed full-color",
+            "Product label grade",
+            "Wall & window safe",
+            "Vehicle-grade adhesive",
+            "Bulk discount pricing"
+          ],
+          "images": [
+            {
+              "src": "/service-images/decals/photo-1.webp",
+              "caption": "Decals Example 1"
+            },
+            {
+              "src": "/service-images/decals/photo-2.webp",
+              "caption": "Decals Example 2"
+            },
+            {
+              "src": "/service-images/decals/photo-3.webp",
+              "caption": "Decals Example 3"
+            }
+          ],
+          "ctaLabel": "Order Decals",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Decals typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Decals?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Decals?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Decals be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Decals after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "survey",
+          "name": "Site Surveys",
+          "tag": "",
+          "heroColor": "#001a1a",
+          "heroTextDark": false,
+          "catTag": "Facilities · Planning",
+          "heroNum": "16",
+          "stats": [
+            {
+              "val": "Free",
+              "lbl": "No-cost assessment"
+            },
+            {
+              "val": "Documented",
+              "lbl": "Full site report"
+            }
+          ],
+          "description": "Professional site surveys before any installation. We measure, photograph and document every surface to ensure a perfect outcome — no surprises on install day.",
+          "features": [
+            "Full measurement survey",
+            "Photo documentation",
+            "Surface assessment",
+            "Installation planning",
+            "Material estimation",
+            "Digital site report"
+          ],
+          "images": [
+            {
+              "src": "/service-images/survey/photo-1.webp",
+              "caption": "Site Surveys Example 1"
+            },
+            {
+              "src": "/service-images/survey/photo-2.webp",
+              "caption": "Site Surveys Example 2"
+            },
+            {
+              "src": "/service-images/survey/photo-3.webp",
+              "caption": "Site Surveys Example 3"
+            }
+          ],
+          "ctaLabel": "Book a Survey",
+          "faqs": [
+            {
+              "q": "How long does the installation process for Site Surveys typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for Site Surveys?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the Site Surveys?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the Site Surveys be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the Site Surveys after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signs",
+      "num": "03",
+      "label": "Signs",
+      "services": [
+        {
+          "id": "led-retrofit",
+          "name": "LED Retrofit",
+          "tag": "Eco-Smart",
+          "heroColor": "#001a0d",
+          "heroTextDark": false,
+          "catTag": "Signs · Lighting Upgrade",
+          "heroNum": "17",
+          "stats": [
+            {
+              "val": "Up to 70%",
+              "lbl": "Energy savings vs. fluorescent"
+            },
+            {
+              "val": "50,000 hrs",
+              "lbl": "Average LED lifespan"
+            }
+          ],
+          "description": "Breathe new life into your existing signs without a full replacement. Our LED retrofit service replaces outdated fluorescent and neon tubes with modern, high-efficiency LED modules — delivering brighter, more uniform illumination at a fraction of the operating cost.",
+          "features": [
+            "Fluorescent-to-LED conversion",
+            "Neon tube replacement",
+            "Cabinet & lightbox retrofits",
+            "Uniform brightness upgrade",
+            "Reduced energy consumption",
+            "Minimal downtime installation"
+          ],
+          "images": [
+            {
+              "src": "/service-images/led-retrofit/photo-1.jpg",
+              "caption": "LED Retrofit Example 1"
+            },
+            {
+              "src": "/service-images/led-retrofit/photo-2.webp",
+              "caption": "LED Retrofit Example 2"
+            },
+            {
+              "src": "/service-images/led-retrofit/photo-3.webp",
+              "caption": "LED Retrofit Example 3"
+            }
+          ],
+          "ctaLabel": "Get LED Retrofit Quote",
+          "faqs": [
+            {
+              "q": "Will an LED retrofit work with my existing sign cabinet?",
+              "a": "In most cases, yes. We assess your existing sign structure and electrical setup to confirm compatibility before recommending a retrofit solution. Most standard lightbox and cabinet signs are excellent candidates."
+            },
+            {
+              "q": "How much can I save on electricity after an LED retrofit?",
+              "a": "Most clients see a 50–70% reduction in lighting energy costs. LEDs also generate far less heat, reducing wear on the sign cabinet itself."
+            },
+            {
+              "q": "How long does a retrofit installation take?",
+              "a": "A typical single-sign retrofit is completed within a few hours. Larger multi-sign projects are scheduled in phases to minimize disruption to your business operations."
+            },
+            {
+              "q": "Do you handle the disposal of the old fluorescent or neon components?",
+              "a": "Yes. We handle compliant disposal of all removed fluorescent tubes and components as part of our service, at no additional charge."
+            },
+            {
+              "q": "Will the brightness be consistent across the whole sign face?",
+              "a": "Absolutely. One of the biggest advantages of LED retrofits is achieving even, shadow-free illumination across the entire sign face, which fluorescent tubes often fail to deliver."
+            }
+          ]
+        },
+        {
+          "id": "sign-repair",
+          "name": "Sign Repair",
+          "tag": "Fast Turnaround",
+          "heroColor": "#1a0a00",
+          "heroTextDark": false,
+          "catTag": "Signs · Maintenance",
+          "heroNum": "18",
+          "stats": [
+            {
+              "val": "Same-Day",
+              "lbl": "Diagnosis available"
+            },
+            {
+              "val": "All Types",
+              "lbl": "Electrical & structural repairs"
+            }
+          ],
+          "description": "A damaged or dark sign costs you visibility and credibility every hour it's out of service. Our sign repair team diagnoses electrical faults, replaces failed components, fixes structural damage, and restores your signage to full operation — fast.",
+          "features": [
+            "Electrical fault diagnosis",
+            "Transformer & ballast replacement",
+            "LED module replacement",
+            "Cracked panel repair",
+            "Letter & graphic restoration",
+            "Weatherproofing & resealing"
+          ],
+          "images": [
+            {
+              "src": "/service-images/sign-repair/photo-1.webp",
+              "caption": "Sign Repair Example 1"
+            },
+            {
+              "src": "/service-images/sign-repair/photo-2.webp",
+              "caption": "Sign Repair Example 2"
+            },
+            {
+              "src": "/service-images/sign-repair/photo-3.webp",
+              "caption": "Sign Repair Example 3"
+            }
+          ],
+          "ctaLabel": "Request Sign Repair",
+          "faqs": [
+            {
+              "q": "My sign is partially lit — can you fix just the affected section?",
+              "a": "Yes. We perform targeted repairs and component replacements rather than requiring a full rebuild, keeping your repair cost as low as possible."
+            },
+            {
+              "q": "Do you offer emergency or after-hours sign repair?",
+              "a": "We offer priority scheduling for urgent repairs, especially for businesses where signage visibility is critical. Contact us to discuss availability for your situation."
+            },
+            {
+              "q": "Can you repair signs you didn't originally install?",
+              "a": "Absolutely. We service all major sign types and brands regardless of who manufactured or installed them originally."
+            },
+            {
+              "q": "How long does a typical sign repair take?",
+              "a": "Minor electrical repairs and component swaps are often completed same-day. Structural repairs or parts that require ordering typically take 2–5 business days."
+            },
+            {
+              "q": "Do you provide a warranty on your repair work?",
+              "a": "Yes. All repair work is covered by our workmanship warranty, and any replacement parts carry the manufacturer's component warranty."
+            }
+          ]
+        },
+        {
+          "id": "channel-letters",
+          "name": "Channel Letters",
+          "tag": "Popular",
+          "heroColor": "#0a001a",
+          "heroTextDark": false,
+          "catTag": "Signs · Exterior",
+          "heroNum": "19",
+          "stats": [
+            {
+              "val": "3D Profile",
+              "lbl": "Dimensional depth & presence"
+            },
+            {
+              "val": "Custom",
+              "lbl": "Any font, color & finish"
+            }
+          ],
+          "description": "Channel letters are the gold standard for professional exterior business signage. Individually fabricated, three-dimensional letters that stand out on any building façade — front-lit, reverse-lit (halo), or combination illuminated for maximum visual impact day and night.",
+          "features": [
+            "Front-lit channel letters",
+            "Reverse halo-lit letters",
+            "Combination lit options",
+            "Raceway or flush mounting",
+            "Custom colors & finishes",
+            "Permit & installation service"
+          ],
+          "images": [
+            {
+              "src": "/service-images/channel-letters/photo-1.webp",
+              "caption": "Channel Letters Example 1"
+            },
+            {
+              "src": "/service-images/channel-letters/photo-2.webp",
+              "caption": "Channel Letters Example 2"
+            },
+            {
+              "src": "/service-images/channel-letters/photo-3.webp",
+              "caption": "Channel Letters Example 3"
+            }
+          ],
+          "ctaLabel": "Design My Channel Letters",
+          "faqs": [
+            {
+              "q": "What is the difference between front-lit and halo (reverse-lit) channel letters?",
+              "a": "Front-lit letters shine light through a translucent colored face for vibrant, high-visibility illumination. Halo-lit letters project light onto the wall behind the letter, creating a sophisticated glowing outline effect."
+            },
+            {
+              "q": "Can channel letters be installed on any type of building surface?",
+              "a": "Channel letters can be mounted on most commercial building materials including brick, stucco, metal panels, EIFS, and wood. We assess the substrate during site survey to recommend the correct mounting method."
+            },
+            {
+              "q": "How long does it take to fabricate and install channel letters?",
+              "a": "Fabrication typically takes 2–4 weeks after design approval. Installation is generally completed in 1 day for standard sets, depending on the mounting complexity and permit timeline."
+            },
+            {
+              "q": "Do channel letters require a permit?",
+              "a": "In most jurisdictions, yes. We handle the permit application process on your behalf, coordinating with local sign codes to ensure full compliance."
+            },
+            {
+              "q": "How durable are channel letters in harsh weather?",
+              "a": "Channel letters are fabricated from aluminum and acrylic, built to withstand years of outdoor exposure including UV, rain, wind, and temperature extremes."
+            }
+          ]
+        },
+        {
+          "id": "3d-acrylic-letters",
+          "name": "3D Acrylic Letters",
+          "tag": "",
+          "heroColor": "#001220",
+          "heroTextDark": false,
+          "catTag": "Signs · Dimensional",
+          "heroNum": "20",
+          "stats": [
+            {
+              "val": "Precision Cut",
+              "lbl": "CNC-routed to exact specs"
+            },
+            {
+              "val": "Interior & Exterior",
+              "lbl": "Versatile applications"
+            }
+          ],
+          "description": "Crisp, polished, and unmistakably premium — 3D acrylic letters add dimension and sophistication to lobbies, reception areas, retail displays, and building exteriors. Available in a full spectrum of colors, finishes, and thicknesses to match any brand identity.",
+          "features": [
+            "CNC-precision cut acrylic",
+            "Gloss, matte & frosted finishes",
+            "Painted or printed faces",
+            "Standoff mounted for depth",
+            "Flush or raised application",
+            "UV & weather-resistant options"
+          ],
+          "images": [
+            {
+              "src": "/service-images/3d-acrylic-letters/photo-1.webp",
+              "caption": "3D Acrylic Letters Example 1"
+            },
+            {
+              "src": "/service-images/3d-acrylic-letters/photo-2.webp",
+              "caption": "3D Acrylic Letters Example 2"
+            },
+            {
+              "src": "/service-images/3d-acrylic-letters/photo-3.webp",
+              "caption": "3D Acrylic Letters Example 3"
+            }
+          ],
+          "ctaLabel": "Quote 3D Acrylic Letters",
+          "faqs": [
+            {
+              "q": "What thickness options are available for 3D acrylic letters?",
+              "a": "We offer acrylic letters ranging from ¼\" to 1\" thickness as standard, with thicker options available for oversized installations. Thicker letters cast more dramatic shadows and have greater visual presence."
+            },
+            {
+              "q": "Can 3D acrylic letters be used outdoors?",
+              "a": "Yes. We use UV-stabilized acrylic and exterior-rated finishes for outdoor applications, ensuring color and clarity hold up against sun, rain, and temperature changes."
+            },
+            {
+              "q": "What mounting methods do you offer?",
+              "a": "We offer flush-mounted, standoff-mounted (which creates a floating shadow effect), and stud-mounted options depending on the substrate and desired visual result."
+            },
+            {
+              "q": "Can I match the letter color exactly to my brand guidelines?",
+              "a": "Absolutely. We can color-match to Pantone, CMYK, or RAL references and apply paint or vinyl to achieve a precise brand color on any letter face."
+            },
+            {
+              "q": "Are 3D acrylic letters suitable for a retail environment with high traffic?",
+              "a": "Yes. When properly mounted at appropriate heights, acrylic letters are highly durable for retail use. We advise on placement and protective coatings based on your specific environment."
+            }
+          ]
+        },
+        {
+          "id": "3d-signs",
+          "name": "3D Signs",
+          "tag": "",
+          "heroColor": "#0d0d00",
+          "heroTextDark": false,
+          "catTag": "Signs · Dimensional",
+          "heroNum": "21",
+          "stats": [
+            {
+              "val": "Multi-Material",
+              "lbl": "Metal, foam, acrylic & more"
+            },
+            {
+              "val": "Custom Shapes",
+              "lbl": "Any logo or form factor"
+            }
+          ],
+          "description": "Go beyond flat graphics with fully dimensional 3D signs crafted from metal, HDU foam, acrylic, or wood composites. Logos, icons, and full sign systems built in three dimensions for a high-end branded presence that flat printing simply cannot achieve.",
+          "features": [
+            "HDU foam carved signs",
+            "Aluminum composite forms",
+            "Mixed-material fabrication",
+            "Painted & wrapped finishes",
+            "Logo & icon reproduction",
+            "Monument & pylon sign elements"
+          ],
+          "images": [
+            {
+              "src": "/service-images/3d-signs/photo-1.webp",
+              "caption": "3D Signs Example 1"
+            },
+            {
+              "src": "/service-images/3d-signs/photo-2.webp",
+              "caption": "3D Signs Example 2"
+            },
+            {
+              "src": "/service-images/3d-signs/photo-3.webp",
+              "caption": "3D Signs Example 3"
+            }
+          ],
+          "ctaLabel": "Start My 3D Sign Project",
+          "faqs": [
+            {
+              "q": "What materials do you use for 3D signs?",
+              "a": "We work with HDU (high-density urethane) foam, aluminum, acrylic, PVC, and wood composites depending on the application, durability requirements, and budget. Each material has distinct advantages for specific environments."
+            },
+            {
+              "q": "Can you reproduce my logo as a 3D sign accurately?",
+              "a": "Yes. We work from your vector artwork files to CNC-route or fabricate shapes that accurately represent your logo, including complex curves and fine details."
+            },
+            {
+              "q": "How are 3D signs finished and protected?",
+              "a": "Signs are primed, painted with UV-resistant automotive-grade paints, or wrapped in cast vinyl. All exterior signs receive a clear protective topcoat for long-term durability."
+            },
+            {
+              "q": "What is the typical lead time for a custom 3D sign?",
+              "a": "Custom 3D sign fabrication typically takes 3–6 weeks from design approval, depending on material availability and project complexity."
+            },
+            {
+              "q": "Can 3D signs be illuminated?",
+              "a": "Yes. We frequently combine 3D fabrication with LED illumination, integrating lighting into the sign structure for halo effects, internal glow, or accent lighting."
+            }
+          ]
+        },
+        {
+          "id": "led-signs",
+          "name": "LED Signs",
+          "tag": "High Impact",
+          "heroColor": "#00101a",
+          "heroTextDark": false,
+          "catTag": "Signs · Digital",
+          "heroNum": "22",
+          "stats": [
+            {
+              "val": "Full Color",
+              "lbl": "Dynamic content display"
+            },
+            {
+              "val": "Remote",
+              "lbl": "Content updated from anywhere"
+            }
+          ],
+          "description": "Capture attention and communicate dynamically with programmable LED signs. From single-color message boards to full-color digital displays, LED signs let you update promotions, hours, and announcements in real time — without ever printing new materials.",
+          "features": [
+            "Full-color LED displays",
+            "Scrolling message boards",
+            "Outdoor weatherproof units",
+            "Remote content management",
+            "Custom cabinet & framing",
+            "Software setup & training"
+          ],
+          "images": [
+            {
+              "src": "/service-images/led-signs/photo-1.webp",
+              "caption": "LED Signs Example 1"
+            },
+            {
+              "src": "/service-images/led-signs/photo-2.webp",
+              "caption": "LED Signs Example 2"
+            },
+            {
+              "src": "/service-images/led-signs/photo-3.webp",
+              "caption": "LED Signs Example 3"
+            }
+          ],
+          "ctaLabel": "Explore LED Sign Options",
+          "faqs": [
+            {
+              "q": "Can I update the content on my LED sign myself?",
+              "a": "Yes. All our programmable LED sign installations include setup of the content management software and hands-on training so your team can update messages, promotions, and schedules independently."
+            },
+            {
+              "q": "Are LED signs suitable for outdoor use in all weather?",
+              "a": "Our outdoor LED signs are rated for full weather exposure with IP65 or higher enclosures, operating reliably in rain, direct sun, and temperature extremes."
+            },
+            {
+              "q": "How bright are LED signs in direct sunlight?",
+              "a": "Our outdoor LED displays use high-brightness panels (typically 5,000–10,000 nits) specifically designed to remain clearly visible even in direct daylight."
+            },
+            {
+              "q": "What size LED sign do I need for my location?",
+              "a": "Sign size depends on your viewing distance, speed of passing traffic, and available mounting space. We provide a site assessment and recommend the optimal pixel pitch and display dimensions for your specific location."
+            },
+            {
+              "q": "Do LED signs require a permit?",
+              "a": "Digital and electronic message center signs are regulated in most municipalities. We manage the permit process and work within local ordinances regarding brightness, animation speed, and display size."
+            }
+          ]
+        },
+        {
+          "id": "ada",
+          "name": "ADA Signs",
+          "tag": "",
+          "heroColor": "#1a1a1a",
+          "heroTextDark": false,
+          "catTag": "Facilities · Compliance",
+          "heroNum": "15",
+          "stats": [
+            {
+              "val": "ADA",
+              "lbl": "Fully compliant"
+            },
+            {
+              "val": "Braille +",
+              "lbl": "Tactile lettering"
+            }
+          ],
+          "description": "ADA-compliant signage that meets federal standards and looks polished. Room signs, restroom signs, wayfinding, and braille — installed with precision and care.",
+          "features": [
+            "Grade 2 braille",
+            "Raised tactile text",
+            "Pictogram icons",
+            "Room identification",
+            "Exit / wayfinding",
+            "Federal compliance"
+          ],
+          "images": [
+            {
+              "src": "/service-images/ada/photo-1.webp",
+              "caption": "ADA Signs Example 1"
+            },
+            {
+              "src": "/service-images/ada/photo-2.webp",
+              "caption": "ADA Signs Example 2"
+            },
+            {
+              "src": "/service-images/ada/photo-3.webp",
+              "caption": "ADA Signs Example 3"
+            }
+          ],
+          "ctaLabel": "Quote ADA Package",
+          "faqs": [
+            {
+              "q": "How long does the installation process for ADA Signs typically take?",
+              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
+            },
+            {
+              "q": "What kind of warranty do you provide for ADA Signs?",
+              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
+            },
+            {
+              "q": "Do I need to clean or prep the surface before you install the ADA Signs?",
+              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
+            },
+            {
+              "q": "Can the ADA Signs be removed later without causing damage?",
+              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
+            },
+            {
+              "q": "How should I maintain and clean the ADA Signs after installation?",
+              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
+            }
+          ]
+        },
+        {
+          "id": "lightbox-cabinet-signs",
+          "name": "Lightbox & Cabinet Signs",
+          "tag": "",
+          "heroColor": "#0a0a1a",
+          "heroTextDark": false,
+          "catTag": "Signs · Illuminated",
+          "heroNum": "23",
+          "stats": [
+            {
+              "val": "360° Visible",
+              "lbl": "Illuminated from within"
+            },
+            {
+              "val": "Single & Double Face",
+              "lbl": "Flexible configurations"
+            }
+          ],
+          "description": "Lightbox and cabinet signs deliver consistent, professional illumination across your full graphic area — logos, colors, and messaging all glowing with even backlit brilliance. Ideal for storefronts, pole signs, monument bases, and interior directories.",
+          "features": [
+            "Single & double-face cabinets",
+            "Internally illuminated faces",
+            "LED backlit panels",
+            "Translucent graphic faces",
+            "Pole & monument mounting",
+            "Custom aluminum fabrication"
+          ],
+          "images": [
+            {
+              "src": "/service-images/lightbox-cabinet-signs/photo-1.webp",
+              "caption": "Lightbox & Cabinet Signs Example 1"
+            },
+            {
+              "src": "/service-images/lightbox-cabinet-signs/photo-2.webp",
+              "caption": "Lightbox & Cabinet Signs Example 2"
+            },
+            {
+              "src": "/service-images/lightbox-cabinet-signs/photo-3.webp",
+              "caption": "Lightbox & Cabinet Signs Example 3"
+            }
+          ],
+          "ctaLabel": "Quote My Lightbox Sign",
+          "faqs": [
+            {
+              "q": "What is the difference between a lightbox and a cabinet sign?",
+              "a": "The terms are often used interchangeably. Both describe an internally illuminated sign enclosure with a graphic face. Cabinet signs tend to refer to larger, freestanding or pole-mounted units, while lightboxes are more commonly wall-mounted slim-profile units."
+            },
+            {
+              "q": "How long do the LED panels inside a lightbox sign last?",
+              "a": "Quality LED panels used in our lightbox signs are rated for 50,000+ hours of operation, meaning years of continuous use before any maintenance is typically required."
+            },
+            {
+              "q": "Can I update the graphic face of my cabinet sign without replacing the whole unit?",
+              "a": "Yes. One of the key advantages of cabinet signs is that graphic faces can be replaced independently when your branding or promotions change, without requiring a new cabinet or electrical system."
+            },
+            {
+              "q": "Are lightbox signs suitable for high-wind locations?",
+              "a": "Yes, provided the mounting structure is engineered for local wind load requirements. We conduct site assessments and specify mounting systems rated for your location's conditions."
+            },
+            {
+              "q": "Can you add my brand's exact Pantone colors to the lightbox graphic face?",
+              "a": "Absolutely. We print translucent graphic faces using color profiles calibrated for backlighting, ensuring your brand colors appear accurate and vivid when the sign is illuminated."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

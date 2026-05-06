@@ -1,0 +1,54 @@
+<div
+  class="flex items-center justify-between px-7 py-3.5 cursor-pointer border-b border-white/5 transition-colors duration-200 hover:bg-[#F5C500]/5"
+  [class.bg-[#F5C500]/[0.07]]="isAllActive()" (click)="selectAll()">
+  <div class="font-secondary text-[15px] tracking-[0.5px] uppercase font-bold transition-colors duration-200"
+    [class.text-[#F5C500]]="isAllActive()" [class.opacity-80]="!isAllActive()">All Projects</div>
+  <span
+    class="font-secondary text-[14px] tracking-[0.5px] uppercase font-bold px-2 py-0.5 bg-[#F5C500]/10 text-[#F5C500] border border-[#F5C500]/20">{{
+    projects.length }}</span>
+</div>
+
+@for (cat of categories; track cat.id) {
+<div class="border-t border-white/5 group" [class.open]="isCatOpen(cat.id)">
+  <div
+    class="flex items-center gap-2.5 py-4 px-7 cursor-pointer transition-colors duration-200 hover:bg-[#F5C500]/5 select-none"
+    (click)="toggleCat(cat.id)">
+    <div class="font-display text-[16px] w-[20px]" [class.text-[#F5C500]]="isCatOpen(cat.id)"
+      [class.text-[#F5C500]/25]="!isCatOpen(cat.id)">{{ cat.num }}</div>
+    <div class="font-secondary text-[15px] tracking-[0.5px] font-bold uppercase flex-1"
+      [class.text-[#F5C500]]="isCatOpen(cat.id)">{{ cat.name }}</div>
+    <span
+      class="font-secondary text-[15px] text-[#F5C500]/90 font-bold px-2 py-0.5 bg-[#F5C500]/10 border border-[#F5C500]/10">{{
+      countCatProjects(cat.id) }}</span>
+    <div class="text-[8px] opacity-25 transition-all duration-300 transform" [class.rotate-90]="isCatOpen(cat.id)"
+      [class.opacity-100]="isCatOpen(cat.id)">▶</div>
+  </div>
+
+  <div class="overflow-hidden transition-[max-height] duration-400 ease-[cubic-bezier(0.4,0,0.2,1)]"
+    [style.max-height]="isCatOpen(cat.id) ? '800px' : '0px'">
+    @for (sub of cat.subcategories; track sub) {
+    @let cnt = countSubProjects(cat.id, sub);
+    @let isActive = activeFilter?.cat === cat.id && activeFilter?.sub === sub;
+
+    <div
+      class="flex items-center justify-between py-3 pr-7 pl-[46px] cursor-pointer border-t border-white/[0.03] transition-colors duration-200 relative group/sub hover:bg-[#F5C500]/[0.04]"
+      [class.bg-[#F5C500]/[0.07]]="isActive" (click)="selectSub(cat.id, sub)">
+
+      <div class="absolute left-0 top-0 bottom-0 w-[2.5px] bg-[#F5C500] origin-bottom transition-transform duration-200"
+        [style.transform]="isActive ? 'scaleY(1)' : 'scaleY(0)'"></div>
+
+      <span class="font-secondary text-[16px] font-bold tracking-[0.5px] uppercase transition-opacity duration-200"
+        [class.opacity-100]="isActive" [class.opacity-80]="!isActive" class="group-hover/sub:opacity-100">{{ sub
+        }}</span>
+
+      <span class="font-secondary text-[15px] tracking-[0.5px] uppercase font-bold px-2 py-0.5 border"
+        [class.bg-[#F5C500]/10]="cnt > 0" [class.text-[#F5C500]]="cnt > 0" [class.border-[#F5C500]/20]="cnt > 0"
+        [class.bg-white/[0.04]]="cnt === 0" [class.text-[#f5f0e8]/50]="cnt === 0"
+        [class.border-white/[0.07]]="cnt === 0">
+        {{ cnt > 0 ? cnt : '—' }}
+      </span>
+    </div>
+    }
+  </div>
+</div>
+}

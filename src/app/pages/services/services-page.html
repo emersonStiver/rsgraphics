@@ -1,0 +1,24 @@
+<div class="page-container rs-scrollbar" [class.show-detail]="activeServiceId != null">
+  <div class="left-panel">
+    <app-services-sidebar class="flex-1 min-h-0" [categories]="categories" [activeServiceId]="activeServiceId"
+      (selectService)="handleSelectService($event)">
+    </app-services-sidebar>
+  </div>
+
+  <div class="right-panel">
+    @if (activeService) {
+    <app-service-detail [service]="activeService" (openModal)="handleOpenModal()" (goBack)="handleGoBack()">
+    </app-service-detail>
+    } @else {
+    <div id="empty">
+      <div class="empty-glyph">RS</div>
+      <div class="empty-text">Select a service</div>
+      <div class="empty-hint">← Choose from the menu</div>
+    </div>
+    }
+  </div>
+</div>
+
+<app-contact-modal [isOpen]="isModalOpen" [categories]="categories" [selectedServiceId]="activeServiceId"
+  (close)="handleCloseModal()">
+</app-contact-modal>

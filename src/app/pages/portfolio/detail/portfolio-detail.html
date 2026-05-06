@@ -1,0 +1,291 @@
+<div
+  class="fixed inset-0 top-[72px] lg:top-[72px] bg-[#0a0a0a] z-50 overflow-y-auto animate-[slideIn_0.32s_cubic-bezier(0.4,0,0.2,1)] rs-scrollbar">
+
+  <div class="site-container">
+
+    <div
+      class="px-6 lg:px-10 py-3.5 border-b border-white/5 flex items-center justify-between sticky top-0 bg-[#0a0a0a]/95 z-20 backdrop-blur-md">
+      <button
+        class="font-secondary text-rs-ui tracking-[2px] uppercase font-bold text-[#f5f0e8]/80 cursor-pointer flex items-center gap-2 transition-colors hover:text-[#F5C500] bg-transparent border-none focus:outline-none"
+        (click)="onClose()">
+        <span class="text-sm">←</span> Back to Portfolio
+      </button>
+
+      <button
+        class="md:hidden bg-[#F5C500] text-[#0a0a0a] px-5 py-2.5 font-secondary text-rs-ui tracking-[1px] font-bold uppercase cursor-pointer border-none transition-colors hover:bg-white focus:outline-none"
+        style="clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);"
+        (click)="openServiceConfigurator()">
+        Start a Project →
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-[1fr_450px]">
+
+      <!-- Image Column -->
+      <div
+        class="relative min-h-[300px] lg:min-h-[440px] border-b lg:border-b-0 lg:border-r border-white/5 bg-[#0a0a0a]">
+        @if (isVideo(project.images.hero)) {
+        <video [muted]="true" class="absolute inset-0 w-full h-full object-cover" [src]="project.images.hero" autoplay
+          muted loop playsinline></video>
+        } @else {
+        <img class="absolute inset-0 w-full h-full object-cover" [ngSrc]="project.images.hero" [alt]="project.name" fill
+          priority>
+        }
+        <div class="absolute inset-0 opacity-10 bg-[#0a0a0a] pointer-events-none mix-blend-multiply"
+          [style.backgroundColor]="project.heroColor"></div>
+      </div>
+
+      <!-- Text Column -->
+      <div
+        class="relative flex flex-col justify-end p-8 lg:p-12 min-h-[300px] lg:min-h-[440px] order-last lg:order-first border-b lg:border-b-0 border-white/5 overflow-hidden"
+        [style.background]="project.accentColor">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/70 to-[#0a0a0a]/10 pointer-events-none"></div>
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-[1fr_auto] items-end w-full gap-7">
+          <div>
+            <div
+              class="font-secondary text-rs-label lg:text-rs-meta tracking-[3px] uppercase text-[#F5C500] font-bold mb-3 flex items-center gap-2">
+              <div class="w-8 h-[2px] bg-[#F5C500]"></div>{{ project.sub }} · {{ project.client }}
+            </div>
+            <div class="font-display text-[clamp(42px,6vw,72px)] tracking-[2px] leading-[0.9] mb-4 text-[#f5f0e8]"
+              [innerHTML]="headlineHtml"></div>
+            <div class="font-secondary text-rs-meta lg:text-base tracking-[1px] uppercase opacity-70 text-[#f5f0e8]">{{
+              project.city }} · {{ project.year }}</div>
+          </div>
+          <div class="hidden md:flex flex-col gap-2.5 items-end shrink-0">
+            @for (k of project.kpis; track k.l) {
+            <div>
+              <div class="font-display text-4xl text-[#F5C500] tracking-[1px] leading-none text-right">{{ k.v }}</div>
+              <div
+                class="font-secondary text-rs-meta tracking-[2px] uppercase opacity-70 font-semibold text-right text-[#f5f0e8]">
+                {{ k.l }}</div>
+            </div>
+            }
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="grid grid-cols-1 min-h-[600px] bg-[#0a0a0a]">
+
+      <div class="p-8 lg:p-12 overflow-hidden">
+        <!-- Act 01 -->
+        <div
+          class="font-secondary text-rs-label tracking-[4px] uppercase text-[#F5C500] font-bold flex items-center gap-2 mb-3">
+          <div class="w-6 h-[2px] bg-[#F5C500]"></div>Act 01
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-8 xl:gap-14 items-start mb-10">
+
+          <!-- Column 1 -->
+          <div>
+            <div class="font-display text-[44px] tracking-[2px] leading-[0.95] mb-5 text-[#f5f0e8]">The Brief</div>
+            <div class="font-body text-[16px] lg:text-[18px] leading-relaxed text-justify opacity-85 text-[#f5f0e8]">{{
+              project.brief?.overview || project.brief }}</div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="xl:pt-[64px]">
+            <div class="font-body text-[16px] lg:text-[18px] leading-relaxed text-justify opacity-75 text-[#f5f0e8]">{{
+              project.brief?.execution || 'No execution strategy provided.' }}</div>
+          </div>
+
+          <!-- Challenge spanning both columns -->
+          <div
+            class="xl:col-span-2 mt-4 p-6 border-l-[4px] border-[#F5C500]/50 bg-[#F5C500]/[0.05] font-body text-[16px] lg:text-[18px] leading-relaxed opacity-90 italic text-[#f5f0e8]">
+            {{ project.challenge }}
+          </div>
+
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-[2px] bg-white/5 my-7 text-center lg:text-left">
+          @for (s of project.specs; track s.l) {
+          <div class="bg-[#0a0a0a] p-4 text-[#f5f0e8]">
+            <div class="font-display text-3xl text-[#F5C500] tracking-[1px] leading-none mb-2">{{ s.v }}</div>
+            <div class="font-secondary text-rs-meta tracking-[2px] uppercase opacity-80 font-semibold text-center">{{
+              s.l }}</div>
+          </div>
+          }
+        </div>
+
+        <div class="h-px bg-white/5 my-8"></div>
+
+        <!-- Act 02 -->
+        <div
+          class="font-secondary text-rs-label tracking-[4px] uppercase text-[#F5C500] font-bold flex items-center gap-2 mb-3">
+          <div class="w-6 h-[2px] bg-[#F5C500]"></div>Act 02
+        </div>
+        <div class="font-display text-[44px] tracking-[2px] leading-[0.95] mb-5 text-[#f5f0e8]">The Build</div>
+        <div class="font-body text-[16px] lg:text-[18px] leading-relaxed opacity-75 max-w-[700px] mb-8 text-[#f5f0e8]">
+          Every installation follows a disciplined process. Here's how the {{ project.client }} project came together.
+        </div>
+
+        <!-- Image carousel -->
+        <div class="relative mt-8 group/carousel">
+
+          <!-- Grid Container -->
+          <div class="grid gap-[2px] overflow-hidden rounded-sm"
+            [style.gridTemplateColumns]="'repeat(' + visibleCount + ', minmax(0, 1fr))'">
+            @for (img of getBuildSlice(); track img; let idx = $index) {
+            <div class="relative overflow-hidden group/item animate-[fadeIn_0.4s_ease-out]" style="aspect-ratio: 4/3;">
+              @if (isVideo(img)) {
+              <video [src]="img" autoplay [muted]="true" loop playsinline
+                class="absolute inset-0 w-full h-full object-cover pointer-events-none transition-transform duration-500 group-hover/item:scale-[1.03]"></video>
+              } @else {
+              <img [ngSrc]="img" [alt]="'Phase ' + (buildOffset + idx + 1)" fill
+                class="absolute inset-0 w-full h-full object-cover block pointer-events-none transition-transform duration-500 group-hover/item:scale-[1.03]">
+              }
+              <div class="absolute inset-0 opacity-20 pointer-events-none mix-blend-multiply"
+                [style.backgroundColor]="project.heroColor"></div>
+              <div
+                class="absolute top-2 left-3 font-display text-4xl text-[#F5C500]/80 leading-none pointer-events-none drop-shadow-md"
+                style="text-shadow: 0 1px 8px rgba(0,0,0,0.9)">
+                0{{ buildOffset + idx + 1 }}
+              </div>
+            </div>
+            }
+            @for (_ of buildPlaceholders; track $index) {
+            <div class="bg-white/[0.02]" style="aspect-ratio: 4/3;"></div>
+            }
+          </div>
+
+          <!-- Navigation Arrows (Sides) -->
+          <!-- Prev Arrow -->
+          <button
+            class="absolute left-0 top-1/2 -translate-y-1/2 w-12 h-20 flex items-center justify-center bg-[#0a0a0a]/60 text-[#F5C500] border-y border-r border-white/10 backdrop-blur-md transition-all hover:bg-[#F5C500] hover:text-[#0a0a0a] disabled:opacity-0 disabled:pointer-events-none z-10"
+            [class.opacity-0]="!buildCanPrev" [disabled]="!buildCanPrev" (click)="buildPrev()">
+            <span class="text-xl">←</span>
+          </button>
+
+          <!-- Next Arrow -->
+          <button
+            class="absolute right-0 top-1/2 -translate-y-1/2 w-12 h-20 flex items-center justify-center bg-[#0a0a0a]/60 text-[#F5C500] border-y border-l border-white/10 backdrop-blur-md transition-all hover:bg-[#F5C500] hover:text-[#0a0a0a] disabled:opacity-0 disabled:pointer-events-none z-10"
+            [class.opacity-0]="!buildCanNext" [disabled]="!buildCanNext" (click)="buildNext()">
+            <span class="text-xl">→</span>
+          </button>
+
+          <!-- Pagination Info -->
+          <div class="flex items-center justify-end gap-3 mt-4">
+            <span class="font-secondary text-rs-tiny tracking-[2px] uppercase opacity-70 text-[#f5f0e8]">
+              {{ buildOffset + 1 }}–{{ buildOffsetEnd }} of {{ buildImages.length }} images
+            </span>
+          </div>
+        </div>
+
+        <!-- Phase text — always shows all 4, independent of carousel position -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mt-8">
+          @for (phase of project.phases; track phase.title; let idx = $index) {
+          <div>
+            <div class="font-display text-[22px] tracking-[1px] leading-none text-[#F5C500] mb-2">
+              0{{ idx + 1 }} {{ phase.title }}
+            </div>
+            <div class="font-body text-[16px] lg:text-[17px] leading-[1.6] text-justify opacity-75 text-[#f5f0e8]">
+              {{ phase.desc }}
+            </div>
+          </div>
+          }
+        </div>
+
+        <div class="h-px bg-white/5 my-8"></div>
+
+        <!-- Act 03 -->
+        <div
+          class="font-secondary text-rs-label tracking-[4px] uppercase text-[#F5C500] font-bold flex items-center gap-2 mb-3">
+          <div class="w-6 h-[2px] bg-[#F5C500]"></div>Act 03
+        </div>
+        <div class="font-display text-[44px] tracking-[2px] leading-[0.95] mb-5 text-[#f5f0e8]">The Result</div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_400px] gap-10 items-start mb-12">
+          <div>
+            <div class="font-body text-[16px] lg:text-[18px] leading-relaxed opacity-75 text-[#f5f0e8] mb-6">Drag the
+              handle
+              left or right to reveal the
+              before and after transformation.</div>
+
+            <div
+              class="relative w-full h-[280px] md:h-[500px] overflow-hidden cursor-col-resize select-none border border-white/[0.07]"
+              #baContainer>
+              <div class="absolute inset-0 pointer-events-none"><img [src]="project.images.after" alt="After"
+                  class="w-full h-full object-cover block"></div>
+
+              <div class="absolute inset-0 overflow-hidden pointer-events-none" style="width: 50%" #baBef>
+                <img [src]="project.images.before" alt="Before"
+                  class="absolute left-0 top-0 h-full object-cover block max-w-none" #baImg>
+              </div>
+
+              <div class="absolute top-0 bottom-0 w-[2px] bg-[#F5C500] -translate-x-1/2 z-10 pointer-events-none"
+                style="left: 50%" #baDiv></div>
+              <div
+                class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#F5C500] rounded-full z-10 flex items-center justify-center pointer-events-none shadow-md"
+                style="left: 50%" #baHdl>
+                <div class="font-display text-[10px] text-[#0a0a0a]">◁▷</div>
+              </div>
+              <div
+                class="absolute bottom-3 left-3 flex font-secondary text-rs-ui tracking-[2px] uppercase font-bold bg-[#0a0a0a]/90 px-3 py-1 text-[#f5f0e8]/80 z-10 pointer-events-none">
+                BEFORE</div>
+              <div
+                class="absolute bottom-3 right-3 flex font-secondary text-rs-ui tracking-[2px] uppercase font-bold bg-[#0a0a0a]/90 px-3 py-1 text-[#F5C500] z-10 pointer-events-none">
+                AFTER</div>
+            </div>
+            <div
+              class="font-secondary text-rs-tiny tracking-[2px] uppercase opacity-60 text-center mt-5 text-[#f5f0e8]">
+              ←
+              Drag to reveal →</div>
+          </div>
+
+          <!-- Materials Column -->
+          <div class="lg:pt-[106px]">
+            <div class="font-secondary text-rs-label tracking-[3px] uppercase text-[#F5C500] font-bold mb-6">Materials
+              Applied</div>
+            <div class="flex flex-col gap-3">
+              @for (m of project.materials; track m.nm) {
+              <div
+                class="bg-white/[0.03] border border-white/[0.07] p-4 flex items-center gap-4 group transition-colors hover:bg-white/[0.05]">
+                <div
+                  class="w-4 h-4 rounded-full shrink-0 border border-white/10 shadow-[0_0_10px_rgba(255,255,255,0.1)]"
+                  [style.backgroundColor]="m.color"></div>
+                <div>
+                  <div class="font-secondary text-base font-bold tracking-[0.5px] text-[#f5f0e8]">{{ m.nm }}</div>
+                  <div class="font-secondary text-rs-tiny tracking-[0.5px] opacity-60 mt-1 text-[#f5f0e8]">{{ m.sub }}
+                  </div>
+                </div>
+              </div>
+              }
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div
+      class="p-8 lg:px-12 lg:py-8 bg-[#141414] border-t border-white/5 grid grid-cols-1 md:grid-cols-[1fr_auto] items-center gap-6 pb-12">
+      <div>
+        <div class="font-secondary text-rs-label tracking-[3px] uppercase text-[#F5C500] font-bold mb-2">Inspired by
+          this
+          project?</div>
+        <div class="font-display text-[28px] tracking-[2px] leading-none text-[#f5f0e8]">Start Your {{ project.sub }}
+          Project</div>
+        <div class="text-rs-meta opacity-75 mt-1 text-[#f5f0e8] max-w-[500px]">Visit our services page to request a
+          custom
+          quote via email and get your project started today.</div>
+      </div>
+      <div class="flex flex-col gap-2 items-start md:items-end">
+        <button
+          class="bg-[#F5C500] text-[#0a0a0a] px-7 py-3.5 font-secondary text-rs-ui tracking-[1.5px] font-bold uppercase cursor-pointer border-none transition-colors hover:bg-white focus:outline-none whitespace-nowrap"
+          style="clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);"
+          (click)="openServiceConfigurator()">
+          Learn more about {{ project.sub }} service →
+        </button>
+        <button
+          class="font-secondary text-rs-ui tracking-[1.5px] font-semibold uppercase opacity-60 cursor-pointer bg-transparent border-none text-white transition-opacity hover:opacity-100 focus:outline-none"
+          (click)="onClose()">
+          View more projects
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,55 @@
+<section class="py-[100px] pl-6 md:pl-12 overflow-hidden relative" appScrollAnimate>
+  <div class="pr-6 md:pr-12 flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6 md:gap-0">
+    <div>
+      <div
+        class="inline-flex items-center gap-2.5 font-secondary text-[16px] tracking-wide text-rs-yellow font-medium mb-4 reveal">
+        <div class="w-6 h-0.5 bg-rs-yellow"></div>
+        Portfolio
+      </div>
+      <h2 class="font-display text-[40px] md:text-[clamp(40px,6vw,72px)] leading-[0.95] tracking-[2px] uppercase m-0 reveal delay-100">
+        Latest <span class="text-rs-yellow">Projects</span>
+      </h2>
+    </div>
+
+    <div class="flex items-center gap-6 reveal delay-200">
+      <div class="hidden md:flex gap-3">
+        <button (click)="scrollLeft()"
+          class="w-10 h-10 border border-rs-yellow/30 flex items-center justify-center text-rs-yellow hover:bg-rs-yellow hover:text-rs-black transition-colors cursor-pointer rounded-full">
+          ←
+        </button>
+        <button (click)="scrollRight()"
+          class="w-10 h-10 border border-rs-yellow/30 flex items-center justify-center text-rs-yellow hover:bg-rs-yellow hover:text-rs-black transition-colors cursor-pointer rounded-full">
+          →
+        </button>
+      </div>
+      <a routerLink="/portfolio"
+        class="flex items-center gap-2 text-rs-white no-underline font-secondary text-[16px] tracking-wide font-medium opacity-70 hover:opacity-100 transition-all duration-200 cursor-pointer">
+        See All Work <span class="text-lg">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="relative">
+    <!-- Edge Shadows for better visibility on mobile -->
+    <div class="absolute left-0 top-0 bottom-4 w-8 bg-gradient-to-r from-rs-black to-transparent pointer-events-none z-10 md:hidden"></div>
+    <div class="absolute right-0 top-0 bottom-4 w-12 bg-gradient-to-l from-rs-black to-transparent pointer-events-none z-10 md:hidden"></div>
+
+    <!-- Mobile Edge Buttons -->
+    <button (click)="scrollLeft()"
+      class="md:hidden absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 w-10 h-10 rounded-full bg-[#0a0a0a] border border-rs-yellow/30 flex flex-col items-center justify-center text-rs-yellow shadow-[0_4px_12px_rgba(0,0,0,0.5)] z-20 hover:bg-rs-yellow hover:text-rs-black transition-colors">
+      <span class="text-xl">←</span>
+    </button>
+    <button (click)="scrollRight()"
+      class="md:hidden absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#0a0a0a] border border-rs-yellow/30 flex flex-col items-center justify-center text-rs-yellow shadow-[0_4px_12px_rgba(0,0,0,0.5)] z-20 hover:bg-rs-yellow hover:text-rs-black transition-colors">
+      <span class="text-xl">→</span>
+    </button>
+
+    <!-- Carousel Container -->
+    <div #carousel class="flex gap-5 overflow-x-auto pr-6 md:pr-12 pb-4 scrollbar-hide snap-x scroll-smooth"
+      style="scrollbar-width: none;">
+      @for (p of projects; track p.id; let i = $index) {
+      <app-project-card [project]="p" (click)="goToProject(p.id)" class="reveal-right" [style.transition-delay.ms]="200 + (i * 150)"></app-project-card>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,252 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  height: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(245, 197, 0, 0.2) transparent;
+}
+
+:host::-webkit-scrollbar {
+  width: 3px;
+}
+
+:host::-webkit-scrollbar-thumb {
+  background: rgba(245, 197, 0, 0.2);
+  border-radius: 2px;
+}
+
+.left-header {
+  padding: 32px 40px 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  flex-shrink: 0;
+}
+
+.left-eyebrow {
+  font-family: var(--font-condensed);
+  font-size: 15px;
+  letter-spacing: 4px;
+  color: var(--color-rs-yellow);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+
+
+.left-title {
+  font-family: var(--font-display);
+  font-size: 42px;
+  letter-spacing: 2px;
+  line-height: 0.95;
+}
+
+.text-rs-yellow {
+  color: var(--color-rs-yellow);
+}
+
+.cat-block {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.cat-header {
+  padding: 18px 40px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: background .2s;
+}
+
+.cat-header:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.cat-num {
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: rgba(245, 197, 0, 0.3);
+  width: 24px;
+  transition: color .3s;
+}
+
+.cat-name {
+  font-family: var(--font-condensed);
+  font-size: 15px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  flex: 1;
+  transition: color .3s;
+}
+
+.cat-arrow {
+  font-size: 9px;
+  opacity: 0.3;
+  transition: transform .3s, opacity .3s;
+}
+
+.cat-block.open .cat-arrow {
+  transform: rotate(90deg);
+  opacity: 1;
+}
+
+.cat-block.open .cat-name {
+  color: var(--color-rs-yellow);
+}
+
+.cat-block.open .cat-num {
+  color: var(--color-rs-yellow);
+}
+
+.service-rows {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height .4s cubic-bezier(.4, 0, .2, 1);
+}
+
+.cat-block.open .service-rows {
+  max-height: 800px;
+}
+
+.svc-row {
+  display: flex;
+  align-items: center;
+  padding: 0 40px 0 76px;
+  cursor: pointer;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  transition: background .2s;
+  position: relative;
+}
+
+.svc-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--color-rs-yellow);
+  transform: scaleY(0);
+  transition: transform .25s;
+  transform-origin: bottom;
+}
+
+.svc-row:hover {
+  background: rgba(245, 197, 0, 0.04);
+}
+
+.svc-row.active {
+  background: rgba(245, 197, 0, 0.07);
+}
+
+.svc-row.active::before {
+  transform: scaleY(1);
+}
+
+.svc-row-inner {
+  flex: 1;
+  padding: 13px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.svc-name {
+  font-family: var(--font-condensed);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  opacity: 0.6;
+  transition: opacity .2s, color .2s;
+}
+
+.svc-row:hover .svc-name,
+.svc-row.active .svc-name {
+  opacity: 1;
+  color: var(--color-rs-white);
+}
+
+.svc-tag {
+  font-family: var(--font-condensed);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--color-rs-yellow);
+  text-transform: uppercase;
+  font-weight: 700;
+  background: rgba(245, 197, 0, 0.1);
+  padding: 2px 6px;
+  border: 1px solid rgba(245, 197, 0, 0.25);
+  opacity: 0;
+  transition: opacity .2s;
+  white-space: nowrap;
+}
+
+.svc-row.active .svc-tag,
+.svc-row:hover .svc-tag {
+  opacity: 1;
+}
+
+.svc-arrow {
+  font-size: 12px;
+  color: var(--color-rs-yellow);
+  opacity: 0;
+  transition: opacity .2s, transform .2s;
+  transform: translateX(-6px);
+}
+
+.svc-row.active .svc-arrow,
+.svc-row:hover .svc-arrow {
+  opacity: 0.6;
+  transform: translateX(0);
+}
+
+/* ── Mobile: make the sidebar full-screen friendly ────────── */
+@media (max-width: 1024px) {
+  :host {
+    /* Takes full container height which is 100dvh - 95px on mobile */
+    height: 100%;
+    overflow-y: auto;
+  }
+
+  .left-header {
+    padding: 28px 24px 20px;
+  }
+
+  /* Make category headers bigger tap targets */
+  .cat-header {
+    padding: 18px 24px 14px;
+    min-height: 56px;
+  }
+
+  /* Service rows: bigger tap area */
+  .svc-row {
+    padding: 0 24px 0 52px;
+  }
+
+  .svc-row-inner {
+    padding: 16px 0;
+  }
+
+  .svc-name {
+    font-size: 15px;
+  }
+
+  /* Hint pill at the very bottom on mobile */
+  #category-list::after {
+    content: 'Tap a service to see details →';
+    display: block;
+    text-align: center;
+    padding: 20px 24px 32px;
+    font-family: var(--font-secondary, Inter, sans-serif);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.18);
+  }
+}
