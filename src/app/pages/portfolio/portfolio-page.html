@@ -4,20 +4,24 @@
   <app-portfolio-hero [meta]="db.meta" [totalProjects]="db.projects.length"></app-portfolio-hero>
 
   <!-- Content Grid: Sidebar + Main Content -->
-  <div class="flex flex-col lg:grid lg:grid-cols-[clamp(240px,18vw,300px)_1fr] flex-1">
+  <!-- The sidebar + hero form an inverse-L; sidebar shares the hero's #141414 bg and flows flush from it -->
+  <div class="flex flex-col lg:grid lg:grid-cols-[clamp(240px,18vw,300px)_1fr] flex-1 bg-[#141414]">
 
-    <!-- Sidebar Column -->
+    <!-- Sidebar Column: seamless continuation of hero bg (inverse-L shape) -->
     <div
-      class="border-b lg:border-b-0 lg:border-r border-white/5 overflow-y-auto bg-[#141414] rs-scrollbar lg:sticky lg:top-[95px] lg:h-[calc(100vh-95px)] w-full">
-      <app-portfolio-sidebar [categories]="db.categories" [projects]="db.projects" [meta]="db.meta"
-        [activeFilter]="activeFilter" (filterSelect)="handleFilter($event)"></app-portfolio-sidebar>
+      class="overflow-y-auto bg-[#141414] rs-scrollbar lg:sticky lg:top-[95px] lg:h-[calc(100vh-95px)] w-full border-r border-white/[0.05]">
+      <!-- Sidebar content sits flush on the same #141414 bg as the hero - no wrapper card -->
+      <div class="relative h-full pt-1">
+        <app-portfolio-sidebar [categories]="db.categories" [projects]="db.projects" [meta]="db.meta"
+          [activeFilter]="activeFilter" (filterSelect)="handleFilter($event)"></app-portfolio-sidebar>
+      </div>
     </div>
 
-    <!-- Main Content Column -->
-    <div class="relative w-full min-h-full bg-[#0a0a0a]">
-      <!-- View Header -->
+    <!-- Main Content Column: rounded top-left corner creates the concave inner-L junction with the sidebar -->
+    <div class="relative w-full min-h-full bg-[#141414] rounded-tl-[28px] overflow-hidden">
+      <!-- View Header sits on #0a0a0a to contrast sidebar, the rounded-tl ripples from the outer wrapper -->
       <div
-        class="px-6 lg:px-10 py-6 lg:py-7 border-b border-white/5 flex flex-wrap items-end justify-between bg-[#0a0a0a]">
+        class="px-6 lg:px-10 py-6 lg:py-7 border-b border-white/5 flex flex-wrap items-end justify-between bg-[#0a0a0a] rounded-tl-[28px]">
         <div>
           <div class="font-secondary text-rs-ui tracking-[3px] uppercase text-[#F5C500]/80 font-bold mb-1.5">{{ viewPath
             }}</div>
@@ -34,8 +38,10 @@
         </div>
       </div>
 
-      <app-portfolio-grid [projects]="filteredProjects" [gridLarge]="gridLarge"
-        (openProject)="handleOpenProject($event)"></app-portfolio-grid>
+      <div class="bg-[#0a0a0a] min-h-full">
+        <app-portfolio-grid [projects]="filteredProjects" [gridLarge]="gridLarge"
+          (openProject)="handleOpenProject($event)"></app-portfolio-grid>
+      </div>
     </div>
 
   </div>

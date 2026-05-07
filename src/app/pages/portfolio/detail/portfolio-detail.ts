@@ -23,6 +23,8 @@ export class PortfolioDetailComponent implements AfterViewInit, OnInit, OnDestro
   // Build carousel state
   buildOffset = 0;           // index of first visible image
   visibleCount = 4;          // images shown at a time
+  // Mobile phase accordion
+  activePhase: number | null = 0;
   private router = inject(Router);
   private quoteService = inject(QuoteService);
 
@@ -188,6 +190,10 @@ export class PortfolioDetailComponent implements AfterViewInit, OnInit, OnDestro
 
   resetBuildCarousel() {
     this.buildOffset = 0;
+  }
+
+  togglePhase(idx: number) {
+    this.activePhase = this.activePhase === idx ? null : idx;
   }
 
   openServiceConfigurator() {

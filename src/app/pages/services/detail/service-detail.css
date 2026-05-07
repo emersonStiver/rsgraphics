@@ -20,7 +20,10 @@
 .d-hero {
   position: relative;
   overflow: hidden;
-  padding: 40px 48px 36px;
+  margin: 40px 48px 0 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 40px 32px 36px;
   flex-shrink: 0;
   min-height: 220px;
   display: flex;
@@ -87,9 +90,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    position: absolute;
-    top: 24px;
-    left: 24px;
+    margin: 32px 20px 0;
     z-index: 10;
 
     /* Styling */
@@ -123,7 +124,7 @@
 
 
 .d-body {
-  padding: 40px 48px;
+  padding: 40px 48px 40px 20px;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -410,8 +411,15 @@
 }
 
 @media (max-width: 768px) {
+  .btn-back-mobile {
+    margin: 24px 24px 0;
+  }
 
-  .d-hero,
+  .d-hero {
+    margin: 24px 24px 0;
+    padding: 32px 24px;
+  }
+
   .d-body {
     padding: 32px 24px;
   }

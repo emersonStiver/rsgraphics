@@ -5,20 +5,20 @@
     100%</div>
   <div class="relative z-10">
     <h2
-      class="font-display text-[40px] md:text-[clamp(40px,5vw,64px)] text-rs-black leading-[0.95] tracking-[2px] uppercase mb-4 reveal-left delay-200">
+      class="font-display text-[40px] md:text-[clamp(40px,5vw,64px)] text-rs-black leading-[0.95] tracking-[2px] uppercase mb-4 reveal delay-100">
       Our Work is <span class="text-[#0a0a0a]">100% Guaranteed</span></h2>
-    <p class="text-black/85 text-[17px] font-base leading-relaxed max-w-[500px] reveal-left delay-300">Every project we deliver is backed by our
+    <p class="text-black/85 text-[17px] font-base leading-relaxed max-w-[500px] reveal delay-150">Every project we deliver is backed by our
       workmanship warranty. We stand behind our installations — if something isn't right, we fix it. Period.</p>
   </div>
   <div class="relative z-10 flex flex-col gap-3 shrink-0">
     <div
-      class="bg-rs-black text-rs-yellow py-3.5 px-7 text-center font-secondary text-rs-tiny tracking-[2px] font-bold uppercase reveal-right delay-400">
+      class="bg-rs-black text-rs-yellow py-3.5 px-7 text-center font-secondary text-rs-tiny tracking-[2px] font-bold uppercase reveal-blur delay-200">
       Workmanship Warranty</div>
     <div
-      class="bg-rs-black text-rs-yellow py-3.5 px-7 text-center font-secondary text-rs-tiny tracking-[2px] font-bold uppercase reveal-right delay-500">
+      class="bg-rs-black text-rs-yellow py-3.5 px-7 text-center font-secondary text-rs-tiny tracking-[2px] font-bold uppercase reveal-blur delay-300">
       Premium Materials</div>
     <div
-      class="bg-rs-black text-rs-yellow py-3.5 px-7 text-center font-secondary text-rs-tiny tracking-[2px] font-bold uppercase reveal-right delay-700">
+      class="bg-rs-black text-rs-yellow py-3.5 px-7 text-center font-secondary text-rs-tiny tracking-[2px] font-bold uppercase reveal-blur delay-400">
       Certified Installers</div>
   </div>
 </div>
@@ -35,8 +35,8 @@
 
   <div class="grid grid-cols-1 lg:grid-cols-3 gap-px bg-white/5">
     @for (cat of categories; track cat.id; let isEven = $even) {
-    <div class="p-8 md:p-12 transition-colors duration-500 reveal" 
-         [style.transition-delay.ms]="200 + ($index * 150)"
+    @let catIndex = $index;
+    <div class="p-8 md:p-12 transition-colors duration-500"
          [class.bg-rs-gray]="isEven" [class.bg-rs-black]="!isEven">
       <div class="font-secondary text-rs-tiny tracking-[3px] text-rs-yellow uppercase font-bold mb-2.5">Category {{
         cat.num }}</div>
@@ -44,7 +44,8 @@
       <ul class="flex flex-col list-none m-0 p-0">
         @for (svc of cat.services; track svc.id; let isLast = $last) {
         <li
-          class="py-4 font-secondary text-[16px] tracking-wide font-medium opacity-85 flex items-center justify-between transition-all duration-300 cursor-pointer hover:opacity-100 hover:text-rs-yellow group pr-2"
+          class="py-4 font-secondary text-[16px] tracking-wide font-medium opacity-85 flex items-center justify-between cursor-pointer hover:opacity-100 hover:text-rs-yellow group pr-2 reveal-blur"
+          [style.transition]="'all 2.4s cubic-bezier(0.16, 1, 0.3, 1) ' + ((catIndex * 150) + ($index * 100)) + 'ms'"
           [class.border-b]="!isLast" [class.border-white/5]="!isLast" routerLink="/services"
           [queryParams]="{service: svc.id}">
           <div class="flex items-center gap-3">

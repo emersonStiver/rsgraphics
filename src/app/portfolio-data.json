@@ -4,7 +4,7 @@
     "tagline": "Every Surface Tells a Story",
     "totalProjects": 20,
     "yearsInBusiness": 3,
-    "statesCovered": 12
+    "statesCovered": 4
   },
   "categories": [
     {
@@ -54,121 +54,21 @@
   ],
   "projects": [
     {
-      "id": "arora-tundra-precision",
-      "cat": "vehicles",
-      "sub": "Fleet Wraps",
-      "client": "Arora Remodeling",
-      "city": "Maryland, DMV",
-      "year": "2024",
-      "name": "Contractor Fleet Wrap",
-      "headline": "Geometric Split.\nSatin-Gloss Precision.",
-      "stat": "Satin-Gloss Hybrid",
-      "heroColor": "#FF6600",
-      "heroText": "#ffffff",
-      "accentColor": "linear-gradient(90deg, #FF8200 0%, #FF6D00 30%, #4A4E4D 70%, #373A36 100%)",
-      "images": {
-        "card": "/portafolio/vehicles/arora/IMG_7248.webp",
-        "hero": "/portafolio/vehicles/arora/IMG_7248.webp",
-        "before": "/portafolio/vehicles/arora/before.webp",
-        "after": "/portafolio/vehicles/arora/IMG_7248.webp",
-        "process": [
-          "/portafolio/vehicles/arora/IMG_7247.webp",
-          "/portafolio/vehicles/arora/IMG_7248.webp",
-          "/portafolio/vehicles/arora/IMG_7249.webp",
-          "/portafolio/vehicles/arora/IMG_7250.webp"
-        ]
-      },
-      "brief": {
-        "overview": "Arora Remodeling needed a mobile flagship reflecting their craftsmanship. We designed a high-contrast partial wrap on a 2024 Toyota Tundra, blending industrial utility with modern aesthetics.",
-        "execution": "A 45-degree kinetic split slices across the front fenders into the rear channels. Typography was scaled for the truck's factory rake, keeping the brand stable at any angle."
-      },
-      "challenge": "Every structural seam was knifeless-tape plotted on a curve to counteract optical distortion across moving panels and deep door channels.",
-      "specs": [
-        {
-          "v": "2024",
-          "l": "Tundra Platform"
-        },
-        {
-          "v": "180°F",
-          "l": "Post-Heat Spec"
-        },
-        {
-          "v": "Plotter",
-          "l": "Vector-Cut Branding"
-        },
-        {
-          "v": "DMV",
-          "l": "Service Territory"
-        }
-      ],
-      "materials": [
-        {
-          "nm": "Satin Metallic",
-          "sub": "Dark Charcoal",
-          "color": "#2F2F2F"
-        },
-        {
-          "nm": "High-Gloss Cast",
-          "sub": "Safety Orange",
-          "color": "#FF6600"
-        },
-        {
-          "nm": "Knifeless Tech",
-          "sub": "Finish Line Tape",
-          "color": "#17ff00"
-        }
-      ],
-      "phases": [
-        {
-          "title": "Teardown & Decon",
-          "desc": "Removing hardware, mirrors, and handles to ensure zero-gap coverage and a factory-style finish."
-        },
-        {
-          "title": "Kinetic Split Mapping",
-          "desc": "Using knifeless tape to establish the geometric diagonal seam across the Tundra's chassis."
-        },
-        {
-          "title": "Satin-Gloss Integration",
-          "desc": "Laying the Satin Dark Grey base, then the vibrant Gloss Orange overlays for maximum depth."
-        },
-        {
-          "title": "Thermal Stabilization",
-          "desc": "Calibrated post-heating to 180°F to neutralize vinyl memory in high-stress recessed channels."
-        }
-      ],
-      "tags": [
-        "Cyber-Aesthetic",
-        "Partial Wrap",
-        "Geometric Split",
-        "Commercial Fleet"
-      ],
-      "kpis": [
-        {
-          "v": "4K",
-          "l": "Resolution Prep"
-        },
-        {
-          "v": "100%",
-          "l": "Paint Protection"
-        }
-      ]
-    },
-    {
       "id": "sazon-mama-culinary-fleet",
       "cat": "vehicles",
       "sub": "Food Trucks",
       "client": "El Sazón de Mamá",
       "city": "Maryland, DMV",
       "year": "2024",
-      "name": "Heritage Food Truck Wrap",
-      "headline": "Dominican Flavors.\nFull-Scale Print.",
+      "name": "Sazón Food Truck",
+      "headline": "Full-Scale Flavor.",
       "stat": "Full-Scale Digital Print",
       "heroColor": "#0038A8",
       "heroText": "#ffffff",
       "accentColor": "linear-gradient(90deg, #002D62 0%, #FFFFFF 15%, #CE1126 40%, #E85D04 70%, #0096C7 100%)",
       "images": {
         "card": "/portafolio/vehicles/sazonmama/IMG_5718.webp",
-        "hero": "/portafolio/vehicles/sazonmama/IMG_5716.webp",
+        "hero": "/portafolio/vehicles/sazonmama/IMG_5719.webm",
         "before": "/portafolio/vehicles/sazonmama/before.webp",
         "after": "/portafolio/vehicles/sazonmama/IMG_5718.webp",
         "process": [
@@ -203,14 +103,19 @@
       ],
       "materials": [
         {
-          "nm": "3M IJ180Cv3",
-          "sub": "Comply Cast Film",
-          "color": "#ffffff"
+          "nm": "Vibrant Digital Inks",
+          "sub": "Dominican Flag Palette",
+          "color": "#C8102E"
         },
         {
-          "nm": "Luster Overlaminate",
-          "sub": "UV/Abrasion Guard",
-          "color": "#f0f0f0"
+          "nm": "High-Res Photography",
+          "sub": "Landscapes & Food Assets",
+          "color": "#F2A900"
+        },
+        {
+          "nm": "DOL 1360Z Laminate",
+          "sub": "High-Gloss UV Protection",
+          "color": "#ffffff"
         },
         {
           "nm": "Seal-it Pen",
@@ -254,13 +159,108 @@
       ]
     },
     {
+      "id": "arora-tundra-precision",
+      "cat": "vehicles",
+      "sub": "Fleet Wraps",
+      "client": "Arora Remodeling",
+      "city": "Maryland, DMV",
+      "year": "2024",
+      "name": "Contractor Fleet Wrap",
+      "headline": "Industrial Utility",
+      "stat": "Satin-Gloss Hybrid",
+      "heroColor": "#FF6600",
+      "heroText": "#ffffff",
+      "accentColor": "linear-gradient(90deg, #FF8200 0%, #FF6D00 30%, #4A4E4D 70%, #373A36 100%)",
+      "images": {
+        "card": "/portafolio/vehicles/arora/IMG_7248.webp",
+        "hero": "/portafolio/vehicles/arora/IMG_7248.webp",
+        "before": "/portafolio/vehicles/arora/before.webp",
+        "after": "/portafolio/vehicles/arora/IMG_7248.webp",
+        "process": [
+          "/portafolio/vehicles/arora/IMG_7247.webp",
+          "/portafolio/vehicles/arora/IMG_7248.webp",
+          "/portafolio/vehicles/arora/IMG_7249.webp",
+          "/portafolio/vehicles/arora/IMG_7250.webp"
+        ]
+      },
+      "brief": {
+        "overview": "The client needed a mobile flagship reflecting their craftsmanship. We designed a high-contrast partial wrap on a 2024 Toyota Tundra, blending industrial utility with modern aesthetics.",
+        "execution": "A 45-degree kinetic split slices across the front fenders into the rear channels. Typography was scaled for the truck's factory rake, keeping the brand stable at any angle."
+      },
+      "challenge": "Every structural seam was knifeless-tape plotted on a curve to counteract optical distortion across moving panels and deep door channels.",
+      "specs": [
+        {
+          "v": "2024",
+          "l": "Tundra Platform"
+        },
+        {
+          "v": "180°F",
+          "l": "Post-Heat Spec"
+        },
+        {
+          "v": "Plotter",
+          "l": "Vector-Cut Branding"
+        },
+        {
+          "v": "DMV",
+          "l": "Service Territory"
+        }
+      ],
+      "materials": [
+        {
+          "nm": "Satin Metallic",
+          "sub": "Dark Charcoal",
+          "color": "#2F2F2F"
+        },
+        {
+          "nm": "High-Gloss Cast",
+          "sub": "Safety Orange",
+          "color": "#FF6600"
+        }
+      ],
+      "phases": [
+        {
+          "title": "Teardown & Decon",
+          "desc": "Removing hardware, mirrors, and handles to ensure zero-gap coverage and a factory-style finish."
+        },
+        {
+          "title": "Kinetic Split Mapping",
+          "desc": "Using knifeless tape to establish the geometric diagonal seam across the Tundra's chassis."
+        },
+        {
+          "title": "Satin-Gloss Integration",
+          "desc": "Laying the Satin Dark Grey base, then the vibrant Gloss Orange overlays for maximum depth."
+        },
+        {
+          "title": "Thermal Stabilization",
+          "desc": "Calibrated post-heating to 180°F to neutralize vinyl memory in high-stress recessed channels."
+        }
+      ],
+      "tags": [
+        "Cyber-Aesthetic",
+        "Partial Wrap",
+        "Geometric Split",
+        "Commercial Fleet"
+      ],
+      "kpis": [
+        {
+          "v": "4K",
+          "l": "Resolution Prep"
+        },
+        {
+          "v": "100%",
+          "l": "Paint Protection"
+        }
+      ]
+    },
+    {
       "id": "lamborghini-gallardo-purple-wrap",
       "cat": "vehicles",
       "sub": "Color Change",
       "client": "Private Client",
       "city": "Maryland, DMV",
       "year": "2025",
-      "name": "Color Transformation",
+      "name": "Gallardo Purple Shift",
       "headline": "From Factory White.\nTo Deep Metallic Purple.",
       "stat": "Full Color Change Wrap",
       "heroColor": "#4B0082",
@@ -281,13 +281,13 @@
         ]
       },
       "brief": {
-        "overview": "This Lamborghini Gallardo underwent a full visual transformation, shifting from factory white to a deep metallic purple finish. The goal was to create a bold, exotic presence while maintaining OEM-level precision and finish quality.",
-        "execution": "Using premium cast vinyl, every panel was individually wrapped and post-heated to ensure long-term durability. Special attention was given to body lines, intakes, and aggressive angles to maintain seamless reflections across the entire vehicle."
+        "overview": "The vehicle underwent a full visual transformation, shifting from factory white to a deep metallic purple finish. The goal was to create a bold, exotic presence while maintaining OEM-level precision and finish quality.",
+        "execution": "Using premium cast vinyl, every panel was wrapped and post-heated to ensure long-term durability. Special attention was given to body lines, intakes, and aggressive angles to maintain seamless reflections across the vehicle."
       },
       "challenge": "The Gallardo’s sharp edges, complex air intakes, and tight panel tolerances required advanced stretching control and precision trimming to avoid tension marks and ensure a flawless, paint-like finish.",
       "specs": [
         {
-          "v": "Gallardo",
+          "v": "Lamborghini Gallardo",
           "l": "Model"
         },
         {
@@ -358,12 +358,12 @@
       "client": "Wildly Native Flower Farm",
       "city": "Maryland, DMV",
       "year": "2024",
-      "name": "Botanical Van Wrap",
-      "headline": "Satin Lavender Canvas.\nBotanical Overlay.",
+      "name": "Wedding Florist Van",
+      "headline": "Nature-Inspired Events",
       "stat": "Satin-Matte Finish",
       "heroColor": "#D19FE8",
       "heroText": "#ffffff",
-      "accentColor": "#C789D6",
+      "accentColor": "linear-gradient(90deg, #B57EDC 0%, #CFA7E8 35%, #E9CFF2 70%, #FFF7FC 100%)",
       "images": {
         "card": "/portafolio/vehicles/wildly-native/after.webp",
         "hero": "/portafolio/vehicles/wildly-native/after.webp",
@@ -377,10 +377,10 @@
         ]
       },
       "brief": {
-        "overview": "Wildly Native needed a mobile identity that felt organic, not commercial. We selected a bespoke Satin Lavender film as the canvas for a custom-illustrated botanical garden wrapping 360° around the Ford Transit.",
+        "overview": "The client needed a mobile identity that felt organic, not commercial. We selected a bespoke Satin Lavender film as the canvas for a custom-illustrated botanical garden wrapping 360° around the Ford Transit.",
         "execution": "Dual-layer approach: full color-change base film followed by plotter-cut white vinyl. The graphic extends onto the glass via perforated film, keeping brand continuity without losing driver visibility."
       },
-      "challenge": "Each botanical element was mathematically positioned to avoid stretching through door gaps, keeping the illustration unbroken when the van is in use.",
+      "challenge": "Each botanical element was strategically positioned to avoid stretching through door gaps, keeping the illustration unbroken when the van is in use.",
       "specs": [
         {
           "v": "Transit",
@@ -452,126 +452,131 @@
       ]
     },
     {
-      "id": "blue-nile-burgers-cyber-wrap",
+      "id": "blue-nile-burgers-food-truck-wrap",
       "cat": "vehicles",
       "sub": "Food Trucks",
       "client": "Blue Nile Burgers",
       "city": "Maryland, DMV",
       "year": "2024",
-      "name": "Cyber Food Truck Wrap",
-      "headline": "Cyber-Electric Identity.\nNeon on Black.",
-      "stat": "Full High-Gloss Digital Wrap",
-      "heroColor": "#00CCFF",
+      "name": "Blue Nile Burgers Branding",
+      "headline": "High-Impact Flavor on Wheels.",
+      "stat": "Full Commercial Branding Wrap",
+      "heroColor": "#00DFFF",
       "heroText": "#ffffff",
-      "accentColor": "linear-gradient(90deg, #00DFFF 0%, #00C4F1 10%, #006080 50%, #1A1A1B 90%, #121212 100%)",
+      "accentColor": "linear-gradient(90deg, #00DFFF 0%, #0088A8 40%, #1A1A1B 85%, #000000 100%)",
       "images": {
-        "card": "/portafolio/vehicles/hamburguers/IMG_4217.webp",
-        "hero": "/portafolio/vehicles/hamburguers/IMG_4219.webp",
+        "card": "/portafolio/vehicles/hamburguers/after.webp",
+        "hero": "/portafolio/vehicles/hamburguers/after.webp",
         "before": "/portafolio/vehicles/hamburguers/before.webp",
         "after": "/portafolio/vehicles/hamburguers/after.webp",
         "process": [
-          "/portafolio/vehicles/hamburguers/IMG_4217.webp",
+          "/portafolio/vehicles/hamburguers/after.webp",
           "/portafolio/vehicles/hamburguers/IMG_4219.webp",
           "/portafolio/vehicles/hamburguers/IMG_4220.webp",
-          "/portafolio/vehicles/hamburguers/IMG_4221.webp"
+          "/portafolio/vehicles/hamburguers/IMG_4222.webp"
         ]
       },
       "brief": {
-        "overview": "Blue Nile Burgers needed a flagship that felt tech-forward. We developed a Cyber-Electric theme—neon blue energy streaks on gloss black—letting high-resolution food assets pop with maximum contrast.",
-        "execution": "Complex panel orchestration keeps energy streaks flowing seamlessly across the cab, sliding doors, and service hatches, unified with a custom QR code for the kitchen network."
+        "overview": "Blue Nile Burgers required a powerful visual identity for festivals. We designed a full wrap featuring high-gloss black with electric blue streaks to make high-resolution food photography pop with maximum contrast.",
+        "execution": "The design integrates contact info—phone, email, and web—alongside social handles. A large QR code provides easy access to digital menus and online ordering while the truck is in service."
       },
-      "challenge": "Maintaining deep black density across cast vinyl and perforated window films while keeping the electric blue highlights vibrant and the rivets tent-free.",
+      "challenge": "The primary challenge was installing over the hundreds of rivets and industrial hinges typical of step vans, ensuring that fine text and food details remained legible and undistorted across the entire surface.",
       "specs": [
         {
           "v": "Step Van",
-          "l": "Industrial Platform"
+          "l": "Industrial Food Truck"
         },
         {
-          "v": "202-Area",
-          "l": "Service Territory"
+          "v": "Branding",
+          "l": "Full Digital Print"
         },
         {
-          "v": "Cast PVC",
-          "l": "High-Tack Vinyl"
+          "v": "Catering Ready",
+          "l": "Visible Contact Info"
         },
         {
-          "v": "High-Gloss",
-          "l": "Finish Spec"
+          "v": "Gloss Finish",
+          "l": "UV Protection"
         }
       ],
       "materials": [
         {
-          "nm": "3M IJ180Cv3",
-          "sub": "Comply Cast Film",
-          "color": "#000000"
+          "nm": "Avery Dennison MPI 1105",
+          "sub": "Deep Black Printed Base",
+          "color": "#0B0C10"
         },
         {
-          "nm": "8518 Laminate",
-          "sub": "High-Gloss Guard",
+          "nm": "Vibrant Digital Inks",
+          "sub": "Electric Blue Streaks",
+          "color": "#00DFFF"
+        },
+        {
+          "nm": "High-Res Food Assets",
+          "sub": "Full Color Imagery",
+          "color": "#D97725"
+        },
+        {
+          "nm": "DOL 1360Z Laminate",
+          "sub": "High-Gloss Protection",
           "color": "#ffffff"
-        },
-        {
-          "nm": "Window Perf",
-          "sub": "60/40 Split",
-          "color": "#8b8b8b"
         }
       ],
       "phases": [
         {
-          "title": "Industrial Surface Prep",
-          "desc": "Aggressive removal of road film and exhaust carbon from the step van's aluminum skin for maximum adhesion."
+          "title": "Surface Preparation",
+          "desc": "Deep cleaning of the aluminum body to remove road film and grease, ensuring maximum adhesion for the long-term outdoor exposure."
         },
         {
-          "title": "Cyber-Streak Alignment",
-          "desc": "Laser-leveling the blue kinetic graphics to hold a consistent trajectory across varying heights and door gaps."
+          "title": "Asset Layout",
+          "desc": "Precise positioning of the high-res burger imagery to avoid critical cuts at door handles, locks, and service window hatches."
         },
         {
-          "title": "Hyper-Res Food Application",
-          "desc": "Laying large-format burger assets so no critical imagery is lost to door handles or hinges."
+          "title": "Rivet Management",
+          "desc": "Using heat tools and specialized rollers to seal the vinyl perfectly around every rivet, preventing lifting or air pockets."
         },
         {
-          "title": "Thermal Stabilization",
-          "desc": "Post-heating every rivet and seam to 180°F to eliminate vinyl memory and prevent lifting in DC humidity."
+          "title": "Finishing Details",
+          "desc": "Application of secondary graphics like 'Yes We Cater' and 'Powered by Kush' branding on upper sections for long-distance visibility."
         }
       ],
       "tags": [
-        "Cyber-Aesthetic",
-        "Food Truck",
-        "Full Wrap",
-        "High-Contrast"
+        "Food Truck Wrap",
+        "Mobile Advertising",
+        "Culinary Branding",
+        "DMV Food Scene"
       ],
       "kpis": [
         {
-          "v": "8K",
-          "l": "Asset Quality"
+          "v": "High-Res",
+          "l": "Food Imagery"
         },
         {
           "v": "100%",
-          "l": "Rivet Conformity"
+          "l": "Brand Visibility"
         }
       ]
     },
     {
-      "id": "the-big-cheese-food-trailer-wrap",
+      "id": "flavor-after-hours-food-trailer-wrap",
       "cat": "vehicles",
       "sub": "Trailers",
-      "client": "The Big Cheese",
+      "client": "Flavor After Hours",
       "city": "Maryland, DMV",
       "year": "2024",
-      "name": "Gourmet Trailer Wrap",
-      "headline": "Cheese Drip Aesthetic.\nBold Catering Graphics.",
-      "stat": "Full-Coverage Specialty Wrap",
-      "heroColor": "#FFD700",
-      "heroText": "#000000",
-      "accentColor": "linear-gradient(135deg, #000000 15%, #311B92 40%, #D42E15 75%, #E65100 100%)",
+      "name": "Premium Food Trailer Wrap",
+      "headline": "Bold Flavor.\nBuilt to Stand Out.",
+      "stat": "Full-Coverage Food Trailer Wrap",
+      "heroColor": "#FF6A3D",
+      "heroText": "#FFFFFF",
+      "accentColor": "linear-gradient(135deg, #000000 15%, #5E35B1 40%, #FF5A36 75%, #1565FF 100%)",
       "images": {
         "card": "/portafolio/vehicles/foodTrailer/IMG_2056.webp",
-        "hero": "/portafolio/vehicles/foodTrailer/IMG_2054.MP4",
+        "hero": "/portafolio/vehicles/foodTrailer/IMG_2056.webp",
         "before": "/portafolio/vehicles/foodTrailer/before2.webp",
         "after": "/portafolio/vehicles/foodTrailer/IMG_2056.webp",
         "detail": "/portafolio/vehicles/foodTrailer/IMG_2059.webp",
         "process": [
-          "/portafolio/vehicles/foodTrailer/IMG_2056.webp",
+          "/portafolio/vehicles/foodTrailer/IMG_2054.webm",
           "/portafolio/vehicles/foodTrailer/IMG_2059.webp",
           "/portafolio/vehicles/foodTrailer/IMG_2060.webp",
           "/portafolio/vehicles/foodTrailer/IMG_2064.webp",
@@ -579,33 +584,33 @@
         ]
       },
       "brief": {
-        "overview": "The client needed a brand transformation so visually dominant it acts as its own event signage. We built a 'melting' aesthetic around the Gourmet Grilled Cheese identity with a high-contrast palette.",
-        "execution": "Full-coverage cast vinyl with a two-tone cheese drip transition from black to golden-yellow. Graphic continuity was maintained across the service window and door seams when the trailer is open."
+        "overview": "A premium full-wrap designed to transform a standard concession trailer into a highly recognizable mobile food brand. The visual system combines deep gloss black with vibrant flowing gradients to maximize visibility in crowded event environments.",
+        "execution": "The trailer was wrapped using high-performance cast vinyl with layered gradient graphics engineered to flow continuously across riveted aluminum panels, wheel arches, and service access points."
       },
-      "challenge": "Food trailers carry hundreds of exterior rivets. Air-release technology and precision heat-forming kept the vinyl flat—preventing the tenting common in high-heat food service environments.",
+      "challenge": "Maintaining smooth graphic continuity across riveted trailer panels and curved wheel sections while preserving deep gloss consistency throughout the installation.",
       "specs": [
         {
           "v": "Concession Trailer",
           "l": "Dual-Axle Mobile Kitchen"
         },
         {
-          "v": "Cheese Drip",
-          "l": "Custom Vector Art"
-        },
-        {
           "v": "Full Wrap",
-          "l": "Opaque Cast Vinyl"
+          "l": "Gloss Cast Vinyl"
         },
         {
-          "v": "High-Gloss",
-          "l": "Food-Grade Laminate"
+          "v": "Custom Graphics",
+          "l": "Gradient Visual System"
+        },
+        {
+          "v": "High Visibility",
+          "l": "Event-Focused Branding"
         }
       ],
       "materials": [
         {
           "nm": "3M IJ180Cv3",
-          "sub": "Comply Print Film",
-          "color": "#FFD700"
+          "sub": "Premium Print Wrap Film",
+          "color": "#FF6A3D"
         },
         {
           "nm": "3M 8518",
@@ -615,36 +620,36 @@
       ],
       "phases": [
         {
-          "title": "Degreasing & Prep",
-          "desc": "Intensive cleaning to remove kitchen grease and road film, ensuring the adhesive bonds to the aluminum skin."
+          "title": "Trailer Preparation",
+          "desc": "Cleaning and surface preparation across all aluminum panels to ensure strong long-term vinyl adhesion."
         },
         {
-          "title": "Graphic Registration",
-          "desc": "Aligning the logo across the service-side door so the text stays legible whether the door is open or closed."
+          "title": "Base Wrap Installation",
+          "desc": "Applying the gloss-black foundation layer with precise alignment around seams, rivets, and trim edges."
         },
         {
-          "title": "Cheese Drip Detail",
-          "desc": "Applying the yellow drip layer with precise trimming around wheel wells for a realistic melting effect."
+          "title": "Gradient Graphic Alignment",
+          "desc": "Installing the flowing purple, orange, and blue graphics while maintaining visual continuity across the entire trailer body."
         },
         {
-          "title": "Social & Contact CTAs",
-          "desc": "Placing social handles and website on the rear and tongue-side for 360-degree marketing coverage."
+          "title": "Branding & CTA Placement",
+          "desc": "Positioning logos, QR codes, and social media elements for visibility during catering events and street service operations."
         }
       ],
       "tags": [
-        "Food Truck Wrap",
-        "Trailer Graphics",
+        "Food Trailer Wrap",
         "Concession Branding",
-        "Gourmet Catering"
+        "Mobile Kitchen Graphics",
+        "Custom Trailer Wrap"
       ],
       "kpis": [
         {
-          "v": "100%",
-          "l": "Visual Appetite Appeal"
+          "v": "360°",
+          "l": "Brand Visibility"
         },
         {
           "v": "Zero",
-          "l": "Rivet Tenting"
+          "l": "Graphic Distortion"
         }
       ]
     },
@@ -655,22 +660,23 @@
       "client": "Private Collector",
       "city": "Maryland, DMV",
       "year": "2024",
-      "name": "Mystery Machine Tribute",
-      "headline": "Nostalgia, Pixel Perfect.\n1969 Aesthetic. 2024 Craft.",
+      "name": "Mystery Machine",
+      "headline": "The Mistery Machine Returns",
       "stat": "Full Iconic Tribute Wrap",
       "heroColor": "#FFD700",
       "heroText": "#ffffff",
       "accentColor": "#00B4FF",
       "images": {
         "card": "/portafolio/vehicles/scoobydoo/after.webp",
-        "hero": "/portafolio/vehicles/scoobydoo/IMG_2682.MP4",
+        "hero": "/portafolio/vehicles/scoobydoo/IMG_2682.webm",
         "before": "/portafolio/vehicles/scoobydoo/before.webp",
         "after": "/portafolio/vehicles/scoobydoo/IMG_2681.webp",
         "process": [
           "/portafolio/vehicles/scoobydoo/after.webp",
+          "/portafolio/vehicles/scoobydoo/IMG_2681.webp",
+          "/portafolio/vehicles/scoobydoo/photo-1.webp",
           "/portafolio/vehicles/scoobydoo/IMG_2680.webp",
           "/portafolio/vehicles/scoobydoo/IMG_2679.webp",
-          "/portafolio/vehicles/scoobydoo/IMG_2681.webp",
           "/portafolio/vehicles/scoobydoo/IMG_2687.webp"
         ]
       },
@@ -753,11 +759,11 @@
       "id": "mg-remodeling-exterior-specialist",
       "cat": "vehicles",
       "sub": "Fleet Wraps",
-      "client": "M&G Remodeling",
+      "client": "EPG Construction",
       "city": "Northern Virginia, DMV",
       "year": "2024",
-      "name": "Exterior Services Transit",
-      "headline": "Service List. High Contrast.\nStreet-Level Authority.",
+      "name": "High-Contrast Service Van",
+      "headline": "Street-Level Authority.",
       "stat": "High-Contrast Service Branding",
       "heroColor": "#000000",
       "heroText": "#ffffff",
@@ -953,14 +959,14 @@
       "city": "Maryland, DMV",
       "year": "2025",
       "name": "Moving & Hauling Fleet",
-      "headline": "Heavy-Duty Branding.\nMulti-Vehicle Fleet.",
+      "headline": "Heavy-Duty Branding",
       "stat": "High-Contrast Partial Fleet Wrap",
       "heroColor": "#0056b3",
       "heroText": "#ffffff",
       "accentColor": "#FF69B4",
       "images": {
         "card": "/portafolio/vehicles/junkRemoval/IMG_5587.webp",
-        "hero": "/portafolio/vehicles/junkRemoval/IMG_5582.MP4",
+        "hero": "/portafolio/vehicles/junkRemoval/IMG_5587.webp",
         "before": "/portafolio/vehicles/junkRemoval/before4.webp",
         "after": "/portafolio/vehicles/junkRemoval/IMG_5587.webp",
         "process": [
@@ -968,11 +974,11 @@
           "/portafolio/vehicles/junkRemoval/IMG_5586.webp",
           "/portafolio/vehicles/junkRemoval/IMG_5587.webp",
           "/portafolio/vehicles/junkRemoval/IMG_5590.webp",
-          "/portafolio/vehicles/junkRemoval/IMG_5583.MP4"
+          "/portafolio/vehicles/junkRemoval/IMG_5583.webm"
         ]
       },
       "brief": {
-        "overview": "A&S Moving needed fleet-wide branding projecting heavy-duty capability. We developed a high-visibility system in royal blue with bold sans-serif typography legible at Beltway speeds.",
+        "overview": "The client needed fleet-wide branding projecting heavy-duty capability. We developed a high-visibility system in royal blue with bold sans-serif typography legible at Beltway speeds.",
         "execution": "Dual-platform application across a Ford Transit and a 16-foot box truck. The box truck features oversized service icons; the van uses sleek aerodynamic branding for residential reach."
       },
       "challenge": "The box truck's flat panels require different tension management than the Transit's curved body lines—the 'A&S' swoosh had to hold identical visual weight and color density across both.",
@@ -1054,7 +1060,7 @@
       "city": "Maryland, DMV",
       "year": "2025",
       "name": "Utility Truck Lettering",
-      "headline": "Segmented. Functional.\nBranded Across Every Door.",
+      "headline": "Segmented Utility Branding",
       "stat": "Utility Bed Branding & Rack Integration",
       "heroColor": "#002D62",
       "heroText": "#ffffff",
@@ -1142,16 +1148,16 @@
       ]
     },
     {
-      "id": "a1-construction-ford-f250-superduty",
+      "id": "ford-f150-lariat-color-change-blue",
       "cat": "vehicles",
       "sub": "Color Change",
-      "client": "A1 Construction & Remodeling",
+      "client": "Private Owner",
       "city": "Maryland, DMV",
-      "year": "2025",
-      "name": "Contractor Pickup Wrap",
-      "headline": "Fleet-Consistent.\nBlue & Gold on the Road.",
-      "stat": "Integrated Bed & Cab Branding",
-      "heroColor": "#002D62",
+      "year": "2026",
+      "name": "Ford F-150 Gloss Blue Color Change",
+      "headline": "From Stealth Grey to Vibrant Gloss Blue.",
+      "stat": "Full Exterior Color Change",
+      "heroColor": "#1E90FF",
       "heroText": "#ffffff",
       "accentColor": "linear-gradient(90deg, #00A9E0 0%, #0072B1 40%, #1A1A1B 85%, #000000 100%)",
       "images": {
@@ -1167,72 +1173,67 @@
         ]
       },
       "brief": {
-        "overview": "The client needed a branding package for their Ford F-250 Super Duty that mirrors the larger fleet. Front panels list core services—Roofing, Siding, Gutters—turning even smaller vehicles into marketing tools.",
-        "execution": "Primary 'A1' corporate blue logo applied to cab doors for immediate identification. The truck bed carries a vertical service stack with gold focal points, positioned high enough to read when the bed is loaded."
+        "overview": "A complete color transformation for this Ford F-150 Lariat. The goal was to move away from the flat, stealthy grey base and upgrade to a striking, high-gloss blue finish that instantly catches the eye on the road.",
+        "execution": "We executed a full exterior color change. Every major body panel was meticulously wrapped to ensure full coverage, ensuring a seamless, paint-like finish across the truck's complex body lines."
       },
-      "challenge": "The cab graphics had to clear the 'Super Duty' and 'F-250' chrome badges while keeping the 'A1' logo proportions intact, and bed graphics had to account for the fuel door and wheel arch flares.",
+      "challenge": "Achieving a flawless, OEM-quality finish required precision tucking around the prominent F-150 Lariat side badges, door handles, and complex front fascia, ensuring absolutely no original dark grey paint showed through the edges.",
       "specs": [
         {
-          "v": "Ford F-250",
-          "l": "Super Duty Crew Cab"
+          "v": "Ford F-150",
+          "l": "Lariat Crew Cab"
         },
         {
-          "v": "Exterior-Ready",
-          "l": "Roofing/Siding/Gutters"
+          "v": "Color Change",
+          "l": "Full Exterior Coverage"
         },
         {
-          "v": "Fleet Consistent",
-          "l": "Blue/Gold Palette"
+          "v": "High-Gloss",
+          "l": "Premium Finish"
         },
         {
-          "v": "High-Contrast",
-          "l": "White Base Design"
+          "v": "Satin Grey",
+          "l": "Original Color"
         }
       ],
       "materials": [
         {
-          "nm": "3M IJ180Cv3",
-          "sub": "Comply Cast Vinyl",
-          "color": "#002D62"
-        },
-        {
-          "nm": "3M 8518",
-          "sub": "Gloss Overlaminate",
-          "color": "#ffffff"
+          "nm": "Premium Cast Vinyl",
+          "sub": "Gloss Intense Blue",
+          "color": "#1E90FF"
         }
       ],
       "phases": [
         {
-          "title": "Badge-Aware Mapping",
-          "desc": "Centering the primary logo between the window line and the front chrome badges with no conflicts."
+          "title": "Disassembly & Prep",
+          "desc": "Thorough deep cleaning, degreasing, and safe removal of exterior trim pieces and handles to allow for deep vinyl tucking."
         },
         {
-          "title": "Bed Panel Alignment",
-          "desc": "Laying out the service menu on the rear quarter panels using the body crease as a horizontal guide."
+          "title": "Precision Application",
+          "desc": "Laying the high-gloss blue film panel by panel, utilizing proper tension and glassing techniques for a smooth surface."
         },
         {
-          "title": "Tailgate Branding",
-          "desc": "Applying the contact info and 'Residential & Commercial' tagline to the tailgate for following traffic visibility."
+          "title": "Badge & Edge Trimming",
+          "desc": "Meticulous relief cuts and trimming around the Lariat fender badges, wheel arches, and window moldings."
         },
         {
-          "title": "Heat Sealing",
-          "desc": "Post-heating vinyl around wheel arches and the fuel door to prevent lifting from outdoor exposure."
+          "title": "Post-Heating & Assembly",
+          "desc": "Heat-sealing all edges and stretched areas to ensure maximum durability, followed by the careful reinstallation of all hardware."
         }
       ],
       "tags": [
-        "Pickup Truck Wrap",
-        "Ford Super Duty",
-        "Roofing Graphics",
-        "Home Improvement Fleet"
+        "Color Change Wrap",
+        "Ford F-150",
+        "Gloss Blue Wrap",
+        "Truck Wrap"
       ],
       "kpis": [
         {
           "v": "100%",
-          "l": "Fleet Parity"
+          "l": "Panel Coverage"
         },
         {
-          "v": "High",
-          "l": "Roadbefore Scan-ability"
+          "v": "OEM",
+          "l": "Paint-Like Finish"
         }
       ]
     },
@@ -1243,7 +1244,7 @@
       "client": "G-Man Game Rentals",
       "city": "Northern Virginia, DMV",
       "year": "2025",
-      "name": "Event Rentals Van Wrap",
+      "name": "Game Rentals Van",
       "headline": "Neon on Dark.\nEvery Service, Visible.",
       "stat": "Full-Coverage Kinetic Branding",
       "heroColor": "#39FF14",
@@ -1343,22 +1344,24 @@
       "client": "Private Customer",
       "city": "Maryland, DMV",
       "year": "2025",
-      "name": "Satin Black F-150",
-      "headline": "Full Stealth Transformation.\nFactory Feel, Custom Finish.",
+      "name": "Custom F-150 Stealth",
+      "headline": "Stealth Satin Black",
       "stat": "Full Body Color Change",
       "heroColor": "#212121",
       "heroText": "#ffffff",
-      "accentColor": "#000000",
+      "accentColor": "linear-gradient(135deg, #FFFFFF 0%, #F0F3F7 35%, #707478 70%, #212121 100%)",
       "images": {
         "card": "/portafolio/vehicles/blackford/IMG_3096.webp",
-        "hero": "/portafolio/vehicles/blackford/IMG_3094.MP4",
+        "hero": "/portafolio/vehicles/blackford/IMG_3094.webm",
         "before": "/portafolio/vehicles/blackford/before.webp",
         "after": "/portafolio/vehicles/blackford/after.webp",
         "process": [
-          "/portafolio/vehicles/blackford/IMG_3091.webp",
           "/portafolio/vehicles/blackford/IMG_3096.webp",
+          "/portafolio/vehicles/blackford/photo-1.webp",
+          "/portafolio/vehicles/blackford/after.webp",
           "/portafolio/vehicles/blackford/IMG_3097.webp",
-          "/portafolio/vehicles/blackford/IMG_3093.MP4"
+          "/portafolio/vehicles/blackford/IMG_3093.webm",
+          "/portafolio/vehicles/blackford/IMG_3091.webp"
         ]
       },
       "brief": {
@@ -1439,7 +1442,7 @@
       "city": "Maryland, DMV",
       "year": "2025",
       "name": "Satin Grey Honda Accord",
-      "headline": "Satin Metallic. Chrome Delete.\nSleek Color Change.",
+      "headline": "Stealth Color Change",
       "stat": "Full Color Change Wrap",
       "heroColor": "#4A4E52",
       "heroText": "#ffffff",
@@ -1536,26 +1539,26 @@
       "city": "Laurel, Maryland",
       "year": "2026",
       "name": "Produce Fleet Box Truck",
-      "headline": "Farm-Fresh Imagery.\nFull-Side Fleet Wrap.",
+      "headline": "Farm-Fresh Imagery",
       "stat": "Full-Side High-Resolution Wrap",
       "heroColor": "#0072BB",
       "heroText": "#ffffff",
-      "accentColor": "#8cc63f",
+      "accentColor": "linear-gradient(90deg, #0B3C5D 0%, #1F6F8B 35%, #3FA34D 65%, #F95738 100%)",
       "images": {
         "card": "/portafolio/vehicles/veggiesTruck/IMG_5467.webp",
         "hero": "/portafolio/vehicles/veggiesTruck/IMG_5467.webp",
         "before": "/portafolio/vehicles/veggiesTruck/before copy.webp",
         "after": "/portafolio/vehicles/veggiesTruck/after.webp",
-        "detail": "/portafolio/vehicles/veggiesTruck/IMG_5468_DETAIL.webp",
         "process": [
-          "/portafolio/vehicles/veggiesTruck/IMG_5994.MP4",
+          "/portafolio/vehicles/veggiesTruck/IMG_5994.webm",
           "/portafolio/vehicles/veggiesTruck/IMG_5467.webp",
-          "/portafolio/vehicles/veggiesTruck/photo-1.webp"
+          "/portafolio/vehicles/veggiesTruck/photo-1.webp",
+          "/portafolio/vehicles/veggiesTruck/photo-2.webp"
         ]
       },
       "brief": {
         "overview": "FreshPoint needed a vibrant fleet wrap for their refrigerated box trucks emphasizing freshness and farm-to-table quality—high-definition produce photography over a rustic blue wood-grain background.",
-        "execution": "Large-format digital printing covers the entire box side panel. The 'fresh everyday' stamp and primary branding are placed for maximum visibility to passing motorists on commercial routes."
+        "execution": "Large-format digital printing covers the entire box side panel. The 'freshpoint' stamp and primary branding are placed for maximum visibility to passing motorists on commercial routes."
       },
       "challenge": "Printing organic textures like wood grain and produce at this scale required multiple test prints to calibrate greens and reds so the imagery looked appetizing, not artificial.",
       "specs": [
@@ -1631,7 +1634,7 @@
       "city": "Jessup, Maryland",
       "year": "2026",
       "name": "Exotic Produce Trailer",
-      "headline": "53 Feet of Flavor.\nTropical Fruits, Highway Scale.",
+      "headline": "53 Feet of Flavor",
       "stat": "53ft Full-Length Specialty Wrap",
       "heroColor": "#000000",
       "heroText": "#8cc63f",
@@ -1727,8 +1730,8 @@
       "client": "Ooh La La Bakery",
       "city": "Maryland, DMV",
       "year": "2026",
-      "name": "Bakery Window Pre-Launch",
-      "headline": "Coming Soon in Style.\nStorefront Build Anticipation.",
+      "name": "Bakery Barricade Wrap",
+      "headline": "Coming Soon in Style",
       "stat": "Full-Coverage Perforated Vinyl",
       "heroColor": "#C1272D",
       "heroText": "#ffffff",
@@ -1830,7 +1833,7 @@
       "city": "Bowie, Maryland",
       "year": "2026",
       "name": "Theme Park Booth Wrap",
-      "headline": "High-Traffic Hub.\nDurable Park Branding.",
+      "headline": "High-Traffic Park Branding.",
       "stat": "Full-Panel Structural Wrap",
       "heroColor": "#005696",
       "heroText": "#ffffff",
@@ -1850,7 +1853,7 @@
       },
       "brief": {
         "overview": "Six Flags America needed a visual overhaul of their Main Street Season Pass booth—modern and vibrant enough to stand out in a crowded park, tough enough for constant guest contact and outdoor exposure.",
-        "execution": "Heavy-duty cast vinyl with abrasion-resistant gloss laminate covers all lower and upper booth panels. Vinyl was precision-cut around service windows and counter ledges to eliminate exposed edges in high-friction zones."
+        "execution": "heavy-duty cast vinyl with abrasion-resistant gloss laminate covers lower and upper booth panels. vinyl was precision-cut around service windows and counter ledges to eliminate exposed edges in high-friction zones."
       },
       "challenge": "Recessed panels and corner moldings required meticulous tucking, and the 'Six Flags' and 'Season Pass' logos had to remain legible across the kiosk's structural seams.",
       "specs": [
@@ -1874,13 +1877,18 @@
       "materials": [
         {
           "nm": "3M IJ180mC",
-          "sub": "Advanced Print Film",
-          "color": "#005696"
+          "sub": "Premium Print Wrap Film",
+          "color": "#00A7A7"
         },
         {
           "nm": "3M 8518",
-          "sub": "Ultra-Gloss Laminate",
-          "color": "#ffffff"
+          "sub": "High-Gloss Protective Laminate",
+          "color": "#FF4FA3"
+        },
+        {
+          "nm": "3M 7725",
+          "sub": "Cut Vinyl Accent Graphics",
+          "color": "#FFF6E8"
         }
       ],
       "phases": [
@@ -1926,7 +1934,7 @@
       "city": "Sterling, Virginia",
       "year": "2026",
       "name": "Mall Barricade Wrap",
-      "headline": "Privacy Meets Presence.\nRetail Storefront Mural.",
+      "headline": "Opaque Storefront Wrap.",
       "stat": "Full-Coverage Opaque Storefront Wrap",
       "heroColor": "#2E7D32",
       "heroText": "#ffffff",
@@ -2023,7 +2031,7 @@
       "city": "Maryland, DMV",
       "year": "2026",
       "name": "Restaurant Sign Restoration",
-      "headline": "Restored. Re-lit. Open.\nChannel Letter Repair.",
+      "headline": "Channel Letter Repair",
       "stat": "Illuminated Channel Letter Restoration",
       "heroColor": "#ED1C24",
       "heroText": "#ffffff",
@@ -2118,23 +2126,23 @@
       "client": "Pampas Grill & Bar",
       "city": "Maryland, DMV",
       "year": "2026",
-      "name": "Grill & Bar Storefront Sign",
-      "headline": "Custom Fabrication.\nIlluminated Identity.",
+      "name": "Storefront Halo Box",
+      "headline": "Illuminated Identity.",
       "stat": "New Fabrication & High-Rise Install",
       "heroColor": "#ED1C24",
       "heroText": "#ffffff",
       "accentColor": "linear-gradient(90deg, #2B0F1A 0%, #5A1E2E 40%, #8C3A50 70%, #F2E9E4 100%)",
       "images": {
         "card": "/portafolio/signs/oohlalasign/IMG_9054.webp",
-        "hero": "/portafolio/signs/oohlalasign/IMG_8997.mp4",
+        "hero": "/portafolio/signs/oohlalasign/IMG_9002.webp",
         "before": "/portafolio/signs/oohlalasign/before.webp",
         "after": "/portafolio/signs/oohlalasign/IMG_9002.webp",
         "detail": "/portafolio/signs/oohlalasign/IMG_8999.webp",
         "process": [
-          "/portafolio/signs/oohlalasign/IMG_8999.webp",
+          "/portafolio/signs/oohlalasign/IMG_9054.webp",
           "/portafolio/signs/oohlalasign/IMG_9002.webp",
           "/portafolio/signs/oohlalasign/IMG_9003.webp",
-          "/portafolio/signs/oohlalasign/IMG_9054.webp"
+          "/portafolio/signs/oohlalasign/IMG_8999.webp"
         ]
       },
       "brief": {

@@ -471,7 +471,7 @@
           "id": "wallgraphics",
           "name": "Wall Graphics",
           "tag": "",
-          "heroColor": "#1a1aff",
+          "heroColor": "#001a1a",
           "heroTextDark": false,
           "catTag": "Facilities · Interior Branding",
           "heroNum": "08",
@@ -853,136 +853,6 @@
             },
             {
               "q": "How should I maintain and clean the Dimensional Lettering after installation?",
-              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
-            }
-          ]
-        },
-        {
-          "id": "decals",
-          "name": "Decals",
-          "tag": "",
-          "heroColor": "#0a1a0a",
-          "heroTextDark": false,
-          "catTag": "Facilities · Accent",
-          "heroNum": "14",
-          "stats": [
-            {
-              "val": "Any Shape",
-              "lbl": "Precision die-cut"
-            },
-            {
-              "val": "Indoor / Out",
-              "lbl": "All surface types"
-            }
-          ],
-          "description": "Custom cut and printed decals for walls, windows, products and vehicles. Precision cut in any shape, any size — from small product labels to large-format wall decals.",
-          "features": [
-            "Die-cut any shape",
-            "Printed full-color",
-            "Product label grade",
-            "Wall & window safe",
-            "Vehicle-grade adhesive",
-            "Bulk discount pricing"
-          ],
-          "images": [
-            {
-              "src": "/service-images/decals/photo-1.webp",
-              "caption": "Decals Example 1"
-            },
-            {
-              "src": "/service-images/decals/photo-2.webp",
-              "caption": "Decals Example 2"
-            },
-            {
-              "src": "/service-images/decals/photo-3.webp",
-              "caption": "Decals Example 3"
-            }
-          ],
-          "ctaLabel": "Order Decals",
-          "faqs": [
-            {
-              "q": "How long does the installation process for Decals typically take?",
-              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
-            },
-            {
-              "q": "What kind of warranty do you provide for Decals?",
-              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
-            },
-            {
-              "q": "Do I need to clean or prep the surface before you install the Decals?",
-              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
-            },
-            {
-              "q": "Can the Decals be removed later without causing damage?",
-              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
-            },
-            {
-              "q": "How should I maintain and clean the Decals after installation?",
-              "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
-            }
-          ]
-        },
-        {
-          "id": "survey",
-          "name": "Site Surveys",
-          "tag": "",
-          "heroColor": "#001a1a",
-          "heroTextDark": false,
-          "catTag": "Facilities · Planning",
-          "heroNum": "16",
-          "stats": [
-            {
-              "val": "Free",
-              "lbl": "No-cost assessment"
-            },
-            {
-              "val": "Documented",
-              "lbl": "Full site report"
-            }
-          ],
-          "description": "Professional site surveys before any installation. We measure, photograph and document every surface to ensure a perfect outcome — no surprises on install day.",
-          "features": [
-            "Full measurement survey",
-            "Photo documentation",
-            "Surface assessment",
-            "Installation planning",
-            "Material estimation",
-            "Digital site report"
-          ],
-          "images": [
-            {
-              "src": "/service-images/survey/photo-1.webp",
-              "caption": "Site Surveys Example 1"
-            },
-            {
-              "src": "/service-images/survey/photo-2.webp",
-              "caption": "Site Surveys Example 2"
-            },
-            {
-              "src": "/service-images/survey/photo-3.webp",
-              "caption": "Site Surveys Example 3"
-            }
-          ],
-          "ctaLabel": "Book a Survey",
-          "faqs": [
-            {
-              "q": "How long does the installation process for Site Surveys typically take?",
-              "a": "Installation times vary based on the scope and size of the project. Typically, standard applications can be completed within 1-2 business days once the final design is approved and materials are prepped."
-            },
-            {
-              "q": "What kind of warranty do you provide for Site Surveys?",
-              "a": "We stand by our workmanship unconditionally. All our installations come with a comprehensive warranty against peeling, bubbling, and premature fading, backed by the material manufacturer guarantees."
-            },
-            {
-              "q": "Do I need to clean or prep the surface before you install the Site Surveys?",
-              "a": "Yes, we require the surface to be thoroughly washed and free of wax, grease, or heavy debris prior to your appointment to ensure maximum material adhesion."
-            },
-            {
-              "q": "Can the Site Surveys be removed later without causing damage?",
-              "a": "Absolutely. We utilize premium architectural and automotive-grade vinyls designed for clean removability. When removed properly, they will not damage factory paint or structural finishes."
-            },
-            {
-              "q": "How should I maintain and clean the Site Surveys after installation?",
               "a": "Hand-washing with a mild detergent is always recommended. Avoid high-pressure washing directly on the edges or using harsh abrasive chemicals, which can compromise the material over time."
             }
           ]

@@ -1,12 +1,12 @@
-<div class="d-hero">
-  <!-- Mobile back bar: only visible below 1024px -->
-  <button class="btn-back-mobile" (click)="onGoBack()">
-    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-      <path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-    </svg>
-    All Services
-  </button>
+<!-- Mobile back bar: only visible below 1024px -->
+<button class="btn-back-mobile" (click)="onGoBack()">
+  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+    <path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+  All Services
+</button>
 
+<div class="d-hero">
   <div class="d-hero-bg" [style.background]="service.heroColor"></div>
   <div class="d-hero-pattern"></div>
   <div class="d-hero-num" [style.color]="service.heroTextDark ? 'rgba(0,0,0,0.1)' : 'rgba(255,255,255,0.06)'">{{

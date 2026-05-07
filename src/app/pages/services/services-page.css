@@ -4,21 +4,22 @@
 
 .page-container {
   display: grid;
-  grid-template-columns: clamp(240px, 18vw, 300px) 1fr;
+  grid-template-columns: clamp(280px, 22vw, 360px) 1fr;
   padding-top: 70px;
-  background: #141414;
+  background: #0a0a0a;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
   align-items: start;
 }
 
 .left-panel {
-  border-right: 1px solid rgba(255, 255, 255, 0.06);
   height: calc(100dvh - 95px);
   position: sticky;
   top: 70px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  /* Match hero: 40px top, symmetric 20px sides */
+  padding: 40px 20px 20px 40px;
 }
 
 .right-panel {
