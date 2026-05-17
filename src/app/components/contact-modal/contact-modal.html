@@ -9,50 +9,65 @@
     </div>
 
     @if (!submitted) {
-      <div class="modal-body">
-        <div class="form-field">
-          <label class="form-label">Full Name</label>
-          <input #nameInput class="form-input" [ngClass]="{'border-red-500': formError && !nameInput.value}" type="text" placeholder="Your full name">
-        </div>
-        <div class="form-field">
-          <label class="form-label">Email Address</label>
-          <input #emailInput class="form-input" [ngClass]="{'border-red-500': formError && !emailInput.value}" type="email" placeholder="your@email.com">
-        </div>
-        <div class="form-field">
-          <label class="form-label">Phone (optional)</label>
-          <input #phoneInput class="form-input" type="tel" placeholder="+1 (000) 000-0000">
-        </div>
-        <div class="form-field">
-          <label class="form-label">Service Needed</label>
-          <select #serviceInput class="form-select" [value]="selectedServiceId">
-            @for (cat of categories; track cat.id) {
-              <optgroup [label]="cat.label">
-                @for (svc of cat.services; track svc.id) {
-                  <option [value]="svc.id">{{ svc.name }}</option>
-                }
-              </optgroup>
+    <div class="modal-body">
+      <div class="form-field">
+        <label class="form-label">Full Name</label>
+        <input #nameInput class="form-input" [ngClass]="{'border-red-500': formErrors.name}" type="text"
+          placeholder="Your full name">
+      </div>
+      <div class="form-field">
+        <label class="form-label">Email Address</label>
+        <input #emailInput class="form-input" [ngClass]="{'border-red-500': formErrors.email}"
+          type="email" placeholder="your@email.com">
+      </div>
+      <div class="form-field">
+        <label class="form-label">Phone Number</label>
+        <input #phoneInput class="form-input" [ngClass]="{'border-red-500': formErrors.phone}" type="tel" placeholder="+1 (000) 000-0000">
+      </div>
+      <div class="form-field">
+        <label class="form-label">Service Needed</label>
+        <select #serviceInput class="form-select" [value]="selectedServiceId">
+          @for (cat of categories; track cat.id) {
+          <optgroup [label]="cat.label">
+            @for (svc of cat.services; track svc.id) {
+            <option [value]="svc.id">{{ svc.name }}</option>
             }
-          </select>
-        </div>
-        <div class="form-field">
-          <label class="form-label">Tell us about your project</label>
-          <textarea #messageInput class="form-textarea" [ngClass]="{'border-red-500': formError && !messageInput.value}" placeholder="Describe your project, timeline, vehicle type, quantity, etc."></textarea>
-        </div>
-        <div class="form-note">We'll get back to you within one business day with a free, no-obligation quote.</div>
+          </optgroup>
+          }
+        </select>
       </div>
+      <div class="form-field">
+        <label class="form-label">Tell us about your project</label>
+        <textarea #messageInput class="form-textarea" [ngClass]="{'border-red-500': formErrors.message}"
+          placeholder="Describe your project, timeline, vehicle type, quantity, etc."></textarea>
+      </div>
+      <div class="form-note">We'll get back to you within one business day with a free, no-obligation quote.</div>
 
-      <div class="modal-footer">
-        <button class="btn-submit" [disabled]="loading" (click)="submitForm($event, nameInput.value, emailInput.value, phoneInput.value, serviceInput.value, messageInput.value)">
-          {{ loading ? 'Sending...' : 'Send Request →' }}
-        </button>
-        <div class="submit-note">No spam · No commitment · 100% free quote</div>
+      @if (apiError) {
+      <div class="error-banner">
+        <span class="error-icon">⚠</span>
+        <div class="error-content">
+          <strong>Submission Error</strong>
+          <p>We couldn't process your request. Please try again or contact us directly at <a
+              href="mailto:rscorporation.us@gmail.com">rscorporation.us@gmail.com</a></p>
+        </div>
       </div>
+      }
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn-submit" [disabled]="loading"
+        (click)="submitForm($event, nameInput.value, emailInput.value, phoneInput.value, serviceInput.value, messageInput.value)">
+        {{ loading ? 'Sending...' : 'Send Request →' }}
+      </button>
+      <div class="submit-note">No spam · No commitment · 100% free quote</div>
+    </div>
     } @else {
-      <div class="submit-success show">
-        <div class="success-check">✔</div>
-        <div class="success-title">Request Sent!</div>
-        <div class="success-msg">We've received your inquiry<br>and will be in touch within<br>one business day.</div>
-      </div>
+    <div class="submit-success show">
+      <div class="success-check">✔</div>
+      <div class="success-title">Request Sent!</div>
+      <div class="success-msg">We've received your inquiry<br>and will be in touch within<br>one business day.</div>
+    </div>
     }
   </div>
 </div>

@@ -8,3 +8,6 @@
   <app-about-strip></app-about-strip>
   <app-contact></app-contact>
 </div>
+
+<app-contact-modal [isOpen]="isModalOpen" [categories]="categories" (close)="handleCloseModal()">
+</app-contact-modal>

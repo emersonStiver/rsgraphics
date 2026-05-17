@@ -32,15 +32,21 @@
       <div class="flex flex-col gap-2 reveal-right delay-200">
         <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Your
           Name</label>
-        <input #nameInput [ngClass]="{'!border-red-500': formError && !nameInput.value}"
+        <input #nameInput [ngClass]="{'!border-red-500': formErrors.name}"
           class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20"
           type="text" placeholder="John Smith">
       </div>
       <div class="flex flex-col gap-2 reveal-right delay-300">
         <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Email</label>
-        <input #emailInput [ngClass]="{'!border-red-500': formError && !emailInput.value}"
+        <input #emailInput [ngClass]="{'!border-red-500': formErrors.email}"
           class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20"
           type="email" placeholder="john@company.com">
+      </div>
+      <div class="flex flex-col gap-2 reveal-right delay-300">
+        <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Phone Number</label>
+        <input #phoneInput [ngClass]="{'!border-red-500': formErrors.phone}"
+          class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20"
+          type="tel" placeholder="(555) 123-4567">
       </div>
       <div class="flex flex-col gap-2 reveal-right delay-400">
         <label class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Service
@@ -58,15 +64,31 @@
           }
         </select>
       </div>
+
       <div class="flex flex-col gap-2 reveal-right delay-500">
         <label
           class="font-secondary text-rs-label tracking-[2px] text-rs-text-muted uppercase font-bold">Message</label>
-        <textarea #messageInput [ngClass]="{'!border-red-500': formError && !messageInput.value}"
+        <textarea #messageInput [ngClass]="{'!border-red-500': formErrors.message}"
           class="bg-rs-gray border border-white/10 p-5 text-rs-white font-secondary text-lg outline-none focus:border-rs-yellow transition-colors duration-200 placeholder-white/20 resize-y min-h-[140px]"
           placeholder="Tell us about your project..."></textarea>
       </div>
+
+      <div class="reveal-right delay-600 text-[10px] opacity-40 font-secondary uppercase tracking-[2px]">
+        Note: We typically respond to all inquiries within one business day.
+      </div>
+
+      @if (apiError) {
+        <div class="error-banner reveal-right">
+          <span class="error-icon">⚠</span>
+          <div class="error-content">
+            <strong>Submission Error</strong>
+            <p>We couldn't process your request. Please try again or contact us directly at <a href="mailto:info@rsgraphics.com">info@rsgraphics.com</a></p>
+          </div>
+        </div>
+      }
+
       <button [disabled]="loading"
-        (click)="submitForm($event, nameInput.value, emailInput.value, serviceInput.value, messageInput.value)"
+        (click)="submitForm($event, nameInput.value, emailInput.value, phoneInput.value, serviceInput.value, messageInput.value)"
         class="bg-rs-yellow text-rs-black py-5 px-8 border-none cursor-pointer font-secondary text-rs-ui tracking-[3px] font-bold uppercase hover:bg-white hover:-translate-y-0.5 transition-all duration-300 mt-4 disabled:opacity-70 disabled:hover:translate-y-0 reveal-right delay-700"
         style="clip-path: polygon(15px 0%, 100% 0%, calc(100% - 15px) 100%, 0% 100%);">
         {{ loading ? 'Sending...' : 'Send Message →' }}

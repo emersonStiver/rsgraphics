@@ -33,11 +33,41 @@
     Our <span class="text-rs-yellow">Services</span>
   </h2>
 
+  <!-- Mobile Navigation Controls -->
+  <div class="flex lg:hidden items-center justify-between mb-8 reveal delay-200">
+    <button (click)="prevCategory()" 
+      class="w-14 h-14 flex items-center justify-center bg-rs-gray border border-white/5 text-white transition-all active:scale-95 duration-300 group">
+      <span class="text-2xl font-light group-hover:text-rs-yellow transition-colors italic">←</span>
+    </button>
+
+    <div class="flex flex-col items-center gap-1.5">
+      <span class="font-secondary text-[10px] tracking-[3px] text-rs-yellow/50 uppercase font-bold">
+        {{ currentCategoryIndex + 1 }} / {{ categories.length }}
+      </span>
+      <div class="flex gap-3">
+        @for (cat of categories; track cat.id) {
+          <div class="h-0.5 transition-all duration-500 rounded-full"
+            [class.w-8]="currentCategoryIndex === $index"
+            [class.w-3]="currentCategoryIndex !== $index"
+            [class.bg-rs-yellow]="currentCategoryIndex === $index"
+            [class.bg-white/10]="currentCategoryIndex !== $index"></div>
+        }
+      </div>
+    </div>
+
+    <button (click)="nextCategory()" 
+      class="w-14 h-14 flex items-center justify-center bg-rs-gray border border-white/5 text-white transition-all active:scale-95 duration-300 group">
+      <span class="text-2xl font-light group-hover:text-rs-yellow transition-colors italic">→</span>
+    </button>
+  </div>
+
   <div class="grid grid-cols-1 lg:grid-cols-3 gap-px bg-white/5">
     @for (cat of categories; track cat.id; let isEven = $even) {
     @let catIndex = $index;
-    <div class="p-8 md:p-12 transition-colors duration-500"
-         [class.bg-rs-gray]="isEven" [class.bg-rs-black]="!isEven">
+    <div class="p-8 md:p-12 transition-all duration-500"
+         [class.bg-rs-gray]="isEven" [class.bg-rs-black]="!isEven"
+         [class.hidden]="$index !== currentCategoryIndex"
+         [class.lg:block]="true">
       <div class="font-secondary text-rs-tiny tracking-[3px] text-rs-yellow uppercase font-bold mb-2.5">Category {{
         cat.num }}</div>
       <div class="font-display text-4xl tracking-[2px] uppercase mb-8">{{ cat.label }}</div>

@@ -1,0 +1,53 @@
+.hero-slide {
+  pointer-events: none;
+}
+
+.hero-slide::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right,
+      rgba(0, 0, 0, 0.82) 0%,
+      rgba(0, 0, 0, 0.5) 40%,
+      rgba(0, 0, 0, 0.15) 100%);
+  z-index: 1;
+}
+
+/* Ensure images have no weird gaps */
+.hero-slide img {
+  will-change: opacity;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  height: 100%;
+}
+
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  /* how tall the fade zone is */
+  background: linear-gradient(to bottom, transparent, black);
+  z-index: 20;
+  /* above the slides */
+  pointer-events: none;
+}
+
+@media (max-width: 1100px) {
+  .hero-bg {
+    height: 48vh;
+  }
+}
+
+@media (max-width: 568px) {
+  .hero-bg {
+    height: 28vh;
+  }
+}

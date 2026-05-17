@@ -3,7 +3,7 @@
     "company": "RS Graphics Installers",
     "tagline": "Every Surface Tells a Story",
     "totalProjects": 20,
-    "yearsInBusiness": 3,
+    "yearsInBusiness": 5,
     "statesCovered": 4
   },
   "categories": [
@@ -32,9 +32,7 @@
         "Window Graphics",
         "Floor Graphics",
         "Dimensional Lettering",
-        "Decals",
-        "ADA Signs",
-        "Site Surveys"
+        "ADA Signs"
       ]
     },
     {
@@ -2217,6 +2215,107 @@
         {
           "v": "High",
           "l": "Brand Authority"
+        }
+      ]
+    },
+    {
+      "id": "ooh-la-la-bakery-night-signage",
+      "cat": "signs",
+      "sub": "Illuminated Channel Letters",
+      "client": "Ooh La La Bakery",
+      "city": "Florida, USA",
+      "year": "2026",
+      "name": "Corner Storefront Glow",
+      "headline": "Warm Light. Sweet Presence.",
+      "stat": "Custom LED Sign Fabrication & Night Install",
+      "heroColor": "#F8F8FF",
+      "heroText": "#111111",
+      "accentColor": "linear-gradient(90deg, #060814 0%, #121A3A 30%, #2D1E4F 55%, #F4D77A 85%, #FFF7E8 100%)",
+      "images": {
+        "card": "/portafolio/signs/ohlalanight/photo-2.webp",
+        "hero": "/portafolio/signs/ohlalanight/photo-4.webp",
+        "before": "/portafolio/signs/ohlalanight/before.webp",
+        "after": "/portafolio/signs/ohlalanight/photo-1.webp",
+        "detail": "/portafolio/signs/ohlalanight/photo-1.webp",
+        "process": [
+          "/portafolio/signs/ohlalanight/photo-2.webp",
+          "/portafolio/signs/ohlalanight/photo-4.webp",
+          "/portafolio/signs/ohlalanight/photo-3.webp",
+          "/portafolio/signs/ohlalanight/photo-1.webp"
+        ]
+      },
+      "brief": {
+        "overview": "Ooh La La Bakery required a high-visibility illuminated storefront sign that could stand out on a dark urban corner while maintaining an elegant and inviting identity.",
+        "execution": "Custom script-style channel letters were fabricated with bright white LED illumination and mounted directly onto the dark facade to create maximum nighttime contrast and upscale curb appeal."
+      },
+      "challenge": "The curved corner architecture and reflective glass surfaces required precise alignment and light calibration to maintain readability from multiple street angles at night.",
+      "specs": [
+        {
+          "v": "Front-Lit",
+          "l": "Script Channel Letters"
+        },
+        {
+          "v": "Custom Typography",
+          "l": "Brand Identity Sign"
+        },
+        {
+          "v": "LED Modules",
+          "l": "Low-Voltage Lighting"
+        },
+        {
+          "v": "Direct Mount",
+          "l": "Facade Installation"
+        }
+      ],
+      "materials": [
+        {
+          "nm": "0.040 Aluminum",
+          "sub": "Letter Returns",
+          "color": "#111111"
+        },
+        {
+          "nm": "White Acrylic",
+          "sub": "Illuminated Faces",
+          "color": "#F8F8FF"
+        },
+        {
+          "nm": "Premium LED",
+          "sub": "Internal Lighting Modules",
+          "color": "#FFF4C2"
+        }
+      ],
+      "phases": [
+        {
+          "title": "Typography Layout",
+          "desc": "Scaling and positioning the custom cursive lettering to maximize visibility across the curved storefront elevation."
+        },
+        {
+          "title": "Electrical Integration",
+          "desc": "Routing concealed low-voltage wiring through the facade while preserving the clean architectural finish."
+        },
+        {
+          "title": "Nighttime Installation",
+          "desc": "Installing and aligning illuminated channel letters after dark to verify real-world brightness and viewing angles."
+        },
+        {
+          "title": "Glow Balancing",
+          "desc": "Fine-tuning LED diffusion and brightness to achieve an elegant halo-free white glow without visible hot spots."
+        }
+      ],
+      "tags": [
+        "Bakery Sign",
+        "Night Signage",
+        "Illuminated Letters",
+        "Storefront Branding"
+      ],
+      "kpis": [
+        {
+          "v": "360°",
+          "l": "Corner Visibility"
+        },
+        {
+          "v": "High",
+          "l": "Nighttime Impact"
         }
       ]
     }

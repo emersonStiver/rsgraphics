@@ -361,32 +361,39 @@
     </div>
 
     <div
-      class="p-8 lg:px-12 lg:py-8 bg-[#141414] border-t border-white/5 grid grid-cols-1 md:grid-cols-[1fr_auto] items-center gap-6 pb-12">
-      <div>
-        <div class="font-secondary text-rs-label tracking-[3px] uppercase text-[#F5C500] font-bold mb-2">Inspired by
-          this
-          project?</div>
-        <div class="font-display text-[28px] tracking-[2px] leading-none text-[#f5f0e8]">Start Your {{ project.sub }}
-          Project</div>
-        <div class="text-rs-meta opacity-75 mt-1 text-[#f5f0e8] max-w-[500px]">Visit our services page to request a
-          custom
-          quote via email and get your project started today.</div>
+      class="p-10 lg:px-16 lg:py-14 bg-[#141414] border-t border-white/5 grid grid-cols-1 md:grid-cols-[1fr_auto] items-center gap-8 lg:gap-12 pb-16 lg:pb-16 relative overflow-hidden">
+      
+      <!-- Subtle accent to tie everything together -->
+      <div class="absolute inset-0 bg-gradient-to-r from-transparent via-[#F5C500]/[0.02] to-transparent pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-6 h-px bg-[#F5C500]"></div>
+          <div class="font-secondary text-rs-label tracking-[3px] uppercase text-[#F5C500] font-bold text-sm md:text-base">
+            Inspired by this project?
+          </div>
+        </div>
+        <div class="font-display text-[36px] md:text-[46px] tracking-[2px] leading-none text-[#f5f0e8] drop-shadow-sm uppercase">
+          Start Your <span class="text-white">{{ project.sub }}</span>
+        </div>
       </div>
-      <div class="flex flex-col gap-2 items-start md:items-end">
+
+      <div class="relative z-10 flex flex-col sm:flex-row justify-start md:justify-end gap-4 w-full md:w-auto mt-2 md:mt-0">
         <button
-          class="bg-[#F5C500] text-[#0a0a0a] px-7 py-3.5 font-secondary text-rs-ui tracking-[1.5px] font-bold uppercase cursor-pointer border-none transition-colors hover:bg-white focus:outline-none whitespace-nowrap"
-          style="clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);"
-          (click)="openServiceConfigurator()">
-          Learn more about {{ project.sub }} service →
-        </button>
-        <button
-          class="font-secondary text-rs-ui tracking-[1.5px] font-semibold uppercase opacity-60 cursor-pointer bg-transparent border-none text-white transition-opacity hover:opacity-100 focus:outline-none"
+          class="font-secondary text-[13px] tracking-[2px] font-bold uppercase cursor-pointer bg-white/5 border border-white/10 text-white/80 px-8 py-4 transition-all hover:bg-white/10 hover:text-white hover:border-white/30 flex items-center justify-center focus:outline-none"
+          style="clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%); min-width: 200px;"
           (click)="onClose()">
-          View more projects
+          View More Projects
+        </button>
+        
+        <button
+          class="bg-[#F5C500] text-[#0a0a0a] px-8 py-4 font-secondary text-[13px] tracking-[2px] font-bold uppercase cursor-pointer border-none transition-all hover:bg-white hover:shadow-[0_4px_15px_rgba(245,197,0,0.3)] flex items-center justify-center gap-2 focus:outline-none whitespace-nowrap"
+          style="clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%); min-width: 200px;"
+          (click)="openServiceConfigurator()">
+          Request Quote →
         </button>
       </div>
+
     </div>
 
   </div>
-
-</div>

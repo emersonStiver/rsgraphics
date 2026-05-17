@@ -11,4 +11,13 @@ import data from '../../../data.json';
 })
 export class Services {
   categories = data.categories;
+  currentCategoryIndex = 0;
+
+  nextCategory() {
+    this.currentCategoryIndex = (this.currentCategoryIndex + 1) % this.categories.length;
+  }
+
+  prevCategory() {
+    this.currentCategoryIndex = (this.currentCategoryIndex - 1 + this.categories.length) % this.categories.length;
+  }
 }

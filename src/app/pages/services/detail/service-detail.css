@@ -258,7 +258,7 @@
 .collage-item img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1), opacity 0.4s;
   opacity: 0;
 }
@@ -584,7 +584,7 @@
   align-items: center;
   background: var(--color-rs-yellow);
   color: #0a0a0a;
-  border: none;
+  border: 3px solid #000000;
   cursor: pointer;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(245, 197, 0, 0.3);
   padding: 0;
@@ -604,11 +604,11 @@
 
 .floating-cta-text {
   font-family: var(--font-condensed, 'Bebas Neue', var(--font-display), sans-serif);
-  font-size: 16px;
+  font-size: 20px;
   letter-spacing: 2px;
   font-weight: 700;
   text-transform: uppercase;
-  padding: 16px 20px 16px 24px;
+  padding: 20px 24px 20px 28px;
 }
 
 .floating-cta-icon {
@@ -616,9 +616,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0 18px;
+  padding: 0 24px;
   align-self: stretch;
-  border-left: 1px solid rgba(0, 0, 0, 0.08);
+  border-left: 2px solid rgba(0, 0, 0, 0.15);
 }
 
 @media (max-width: 768px) {
@@ -628,11 +628,11 @@
   }
 
   .floating-cta-text {
-    font-size: 14px;
-    padding: 14px 16px 14px 20px;
+    font-size: 16px;
+    padding: 16px 20px 16px 24px;
   }
 
   .floating-cta-icon {
-    padding: 0 14px;
+    padding: 0 18px;
   }
 }

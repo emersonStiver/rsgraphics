@@ -257,8 +257,11 @@ export class Nav {
       const sub = this.quoteService.activeSubcategory();
       const serviceId = sub ? this.quoteService.getServiceId(sub) : 'fleet';
       this.router.navigate(['/services'], { queryParams: { service: serviceId } });
+    } else if (this.router.url === '/' || this.router.url === '' || this.router.url.startsWith('/#')) {
+      // Home page: open modal
+      this.quoteService.triggerModal();
     } else {
-      // Default / home page fallback
+      // Default fallback
       this.router.navigate(['/services'], { queryParams: { service: 'fleet' } });
     }
 

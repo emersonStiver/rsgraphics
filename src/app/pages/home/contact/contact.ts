@@ -16,20 +16,32 @@ export class Contact {
   private contactService = inject(ContactService);
 
   submitted = false;
+  apiError = false;
   loading = false;
-  formError = false;
+  formErrors = { name: false, email: false, phone: false, message: false };
 
-  submitForm(event: Event, name: string, email: string, serviceId: string, message: string) {
+  submitForm(event: Event, name: string, email: string, phone: string, serviceId: string, message: string) {
     event.preventDefault();
-    if (!name.trim() || !email.trim() || !message.trim()) {
-      this.formError = true;
+    
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    // Basic phone validation: allows digits, spaces, plus, hyphens, and parens, between 7 and 20 characters
+    const phoneRegex = /^\+?[\d\s\-\(\)]{7,20}$/;
+
+    this.formErrors = {
+      name: !name.trim(),
+      email: !email.trim() || !emailRegex.test(email),
+      phone: !phone.trim() || !phoneRegex.test(phone),
+      message: !message.trim()
+    };
+
+    if (Object.values(this.formErrors).some(error => error)) {
       return;
     }
     
-    this.formError = false;
+    this.apiError = false;
     this.loading = true;
 
-    const payload: ContactData = { name, email, serviceId, message };
+    const payload: ContactData = { name, email, phone, serviceId, message };
 
     this.contactService.submitContactForm(payload).subscribe({
       next: () => {
@@ -39,8 +51,7 @@ export class Contact {
       error: (err: any) => {
         console.error('Error submitting form', err);
         this.loading = false;
-        // Simulate success for now if API not ready
-        this.submitted = true;
+        this.apiError = true;
       }
     });
   }

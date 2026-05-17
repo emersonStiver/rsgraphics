@@ -7,14 +7,14 @@ import { Subject } from 'rxjs';
 export class QuoteService {
   activeSubcategory = signal<string | null>(null);
   openModal$ = new Subject<void>();
-  
+
   triggerModal() {
     this.openModal$.next();
   }
 
   getServiceId(sub: string | null): string | null {
     if (!sub) return null;
-    
+
     // Mapping from portfolio subcategory to service detail ID
     const mapping: { [key: string]: string } = {
       // Vehicles
@@ -24,7 +24,7 @@ export class QuoteService {
       'Trailers': 'trailers',
       'Box Trucks': 'boxtruck',
       'Car Lettering': 'lettering',
-      'Color Change Wraps': 'colorchange',
+      'Color Change': 'colorchange',
 
       // Facilities
       'Wall Graphics': 'wallgraphics',
@@ -33,17 +33,15 @@ export class QuoteService {
       'Window Graphics': 'windowgraphics',
       'Floor Graphics': 'floor',
       'Dimensional Lettering': 'dimensional',
-      'ADA Signs': 'ada',
-      'Site Surveys': 'survey',
 
       // Signs
-      'Led Retrofit': 'illuminated',
-      'Sign Repair': 'illuminated',
-      'Channel Letters': 'illuminated',
-      '3D Acrylic Letters': 'illuminated',
-      '3D Signs': 'illuminated',
-      'LED Signs': 'illuminated',
-      'Lightbox - Cabinet Signs': 'illuminated'
+      'Led Retrofit': 'led-retrofit',
+      'Sign Repair': 'sign-repair',
+      'Channel Letters': 'channel-letters',
+      '3D Acrylic Letters': '3d-acrylic-letters',
+      '3D Signs': '3d-signs',
+      'ADA Signs': 'ada',
+      'Lightbox - Cabinet Signs': 'lightbox-cabinet-signs'
     };
 
     return mapping[sub] || 'fleet';

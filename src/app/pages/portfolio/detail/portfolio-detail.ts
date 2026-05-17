@@ -201,10 +201,17 @@ export class PortfolioDetailComponent implements AfterViewInit, OnInit, OnDestro
 
     // Close overlay then navigate
     this.onClose();
-    if (serviceId) {
-      this.router.navigate(['/services'], { queryParams: { service: serviceId } });
-    } else {
-      this.router.navigate(['/services']);
-    }
+    
+    // Navigate, and once complete, delay slightly to ensure the services page is initialized,
+    // then trigger the contact modal to open.
+    const navPromise = serviceId
+      ? this.router.navigate(['/services'], { queryParams: { service: serviceId } })
+      : this.router.navigate(['/services']);
+
+    navPromise.then(() => {
+      setTimeout(() => {
+        this.quoteService.triggerModal();
+      }, 150); // Small delay to guarantee services-page.ts has fully initialized its subscription
+    });
   }
 }

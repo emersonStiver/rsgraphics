@@ -31,7 +31,7 @@ export class ServiceDetail implements OnChanges, OnInit {
   updatePageSize() {
     if (typeof window !== 'undefined') {
       const width = window.innerWidth;
-      
+
       if (width <= 480) {
         this.pageSize = 1;
       } else if (width <= 768) {

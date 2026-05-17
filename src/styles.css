@@ -22,16 +22,20 @@
 }
 
 @layer base {
-  html, body {
+
+  html,
+  body {
     scrollbar-width: thin;
     scrollbar-color: rgba(245, 197, 0, 0.2) transparent;
   }
 
-  html::-webkit-scrollbar, body::-webkit-scrollbar {
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
     width: 3px;
   }
 
-  html::-webkit-scrollbar-thumb, body::-webkit-scrollbar-thumb {
+  html::-webkit-scrollbar-thumb,
+  body::-webkit-scrollbar-thumb {
     background: rgba(245, 197, 0, 0.2);
     border-radius: 2px;
   }
@@ -46,7 +50,7 @@
 
 @layer utilities {
   .site-container {
-    max-width: 1920px;
+    max-width: 1720px;
     margin-inline: auto;
     width: 100%;
   }
@@ -58,7 +62,8 @@
     transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
-  .fade-up.is-visible, .is-visible .fade-up {
+  .fade-up.is-visible,
+  .is-visible .fade-up {
     opacity: 1;
     transform: translateY(0);
   }
@@ -89,46 +94,102 @@
     transition: all 1.6s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
-  .is-visible.reveal, .is-visible .reveal,
-  .is-visible.reveal-left, .is-visible .reveal-left,
-  .is-visible.reveal-right, .is-visible .reveal-right,
-  .is-visible.reveal-blur, .is-visible .reveal-blur {
+  .is-visible.reveal,
+  .is-visible .reveal,
+  .is-visible.reveal-left,
+  .is-visible .reveal-left,
+  .is-visible.reveal-right,
+  .is-visible .reveal-right,
+  .is-visible.reveal-blur,
+  .is-visible .reveal-blur {
     opacity: 1;
     transform: translate(0) scale(1);
     filter: blur(0);
   }
 
   /* Stagger Delays */
-  .delay-100 { transition-delay: 100ms; animation-delay: 100ms; }
-  .delay-150 { transition-delay: 150ms; animation-delay: 150ms; }
-  .delay-200 { transition-delay: 200ms; animation-delay: 200ms; }
-  .delay-300 { transition-delay: 300ms; animation-delay: 300ms; }
-  .delay-400 { transition-delay: 400ms; animation-delay: 400ms; }
-  .delay-500 { transition-delay: 500ms; animation-delay: 500ms; }
-  .delay-700 { transition-delay: 700ms; animation-delay: 700ms; }
+  .delay-100 {
+    transition-delay: 100ms;
+    animation-delay: 100ms;
+  }
+
+  .delay-150 {
+    transition-delay: 150ms;
+    animation-delay: 150ms;
+  }
+
+  .delay-200 {
+    transition-delay: 200ms;
+    animation-delay: 200ms;
+  }
+
+  .delay-300 {
+    transition-delay: 300ms;
+    animation-delay: 300ms;
+  }
+
+  .delay-400 {
+    transition-delay: 400ms;
+    animation-delay: 400ms;
+  }
+
+  .delay-500 {
+    transition-delay: 500ms;
+    animation-delay: 500ms;
+  }
+
+  .delay-700 {
+    transition-delay: 700ms;
+    animation-delay: 700ms;
+  }
 
   /* Load Animations (No Scroll Requirement) */
   @keyframes heroFadeUp {
-    0% { opacity: 0; transform: translateY(40px); }
-    100% { opacity: 1; transform: translateY(0); }
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
+
   @keyframes heroFadeLeft {
-    0% { opacity: 0; transform: translateX(-40px); }
-    100% { opacity: 1; transform: translateX(0); }
+    0% {
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
   }
+
   @keyframes heroFadeRight {
-    0% { opacity: 0; transform: translateX(40px); }
-    100% { opacity: 1; transform: translateX(0); }
+    0% {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
   }
 
   .load-up {
     opacity: 0;
     animation: heroFadeUp 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
+
   .load-left {
     opacity: 0;
     animation: heroFadeLeft 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
+
   .load-right {
     opacity: 0;
     animation: heroFadeRight 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -146,5 +207,64 @@
   .rs-scrollbar::-webkit-scrollbar-thumb {
     background: rgba(245, 197, 0, 0.2) !important;
     border-radius: 2px;
+  }
+
+  .error-banner {
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(220, 38, 38, 0.2);
+    padding: 16px;
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+
+  .error-icon {
+    color: #dc2626;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .error-content strong {
+    font-family: var(--font-secondary);
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #dc2626;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .error-content p {
+    font-family: var(--font-body);
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.5;
+    opacity: 0.8;
+    color: var(--color-rs-white);
+  }
+
+  .error-content a {
+    color: var(--color-rs-yellow);
+    text-decoration: none;
+    font-weight: 700;
+    border-bottom: 1px solid rgba(245, 197, 0, 0.3);
+  }
+
+  /* Dropdown Readability */
+  select optgroup {
+    background: #1a1a1a !important;
+    color: var(--color-rs-yellow) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  select option {
+    background: #1a1a1a !important;
+    color: var(--color-rs-white) !important;
+    font-weight: 400;
+    text-transform: none;
+    padding: 10px;
   }
 }

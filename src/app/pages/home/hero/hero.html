@@ -1,66 +1,88 @@
 <section
-  class="min-h-screen grid grid-cols-1 lg:grid-cols-2 items-center px-6 md:px-12 pt-[120px] pb-20 relative overflow-hidden">
-  <div class="absolute inset-0 pointer-events-none opacity-[0.030]"
+  class="min-h-screen grid grid-cols-1 lg:grid-cols-2 items-center px-6 md:px-12 pt-[120px] pb-20 relative overflow-hidden bg-black">
+
+  <!-- Left Side Gradient Overlay -->
+  <div
+    style="position: absolute; top: 0; left: 0; height: 100%; width: 55%; background: linear-gradient(to right, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.75) 40%, rgba(0,0,0,0) 100%); z-index: 5; pointer-events: none;">
+  </div>
+
+  <!-- Carousel Background Layer -->
+  <div class="hero-bg">
+    <div *ngFor="let image of images; let i = index" class="absolute inset-0 hero-slide"
+      [style.opacity]="(i === currentIndex || i === previousIndex) ? 1 : 0"
+      [style.z-index]="i === currentIndex ? 10 : (i === previousIndex ? 5 : 0)"
+      style="transition: opacity 1.8s ease-in-out;">
+      <img [src]="image" class="w-full h-full object-fit object-top lg:object-center" alt="Background slide">
+    </div>
+  </div>
+
+
+  <!-- Fixed Pattern Overlay (Must stay above images but below content) -->
+  <div class="absolute inset-0 pointer-events-none opacity-[0.030] z-[1]"
     style="background: repeating-linear-gradient(-45deg, transparent, transparent 60px, var(--color-rs-yellow) 60px, var(--color-rs-yellow) 61px);">
   </div>
 
-  <div class="relative z-10 flex flex-col items-start pt-10 lg:pt-0 load-left delay-100">
-
+  <!-- Main Content Area -->
+  <div class="relative z-20 flex flex-col items-start pt-10 lg:pt-0 load-left delay-100 w-full lg:col-span-2">
     <h1
       class="font-display text-[72px] sm:text-[90px] lg:text-[clamp(72px,10vw,130px)] leading-[0.9] tracking-wider uppercase">
       We<br>
       <span class="text-transparent" style="-webkit-text-stroke: 1px var(--color-rs-white);">Wrap</span><br>
       <span class="text-rs-yellow">Every</span>thing
     </h1>
-    <p class="mt-7 text-[16px] md:text-[18px] font-base leading-relaxed opacity-85 max-w-[440px] text-white"> Fleet
+    <p class="mt-7 text-[16px] md:text-[18px] font-base leading-relaxed opacity-85 max-w-[500px] text-white"> Fleet
       wraps, vehicle graphics, wall
       murals, window films & more. RS Graphics Installers turns surfaces into statements. </p>
-    <div class="flex flex-col sm:flex-row gap-5 mt-10 items-start sm:items-center">
-      <a routerLink="/portfolio"
-        class="inline-block bg-rs-yellow text-rs-black py-4 px-10 font-secondary text-rs-ui tracking-[1px] font-bold uppercase no-underline hover:bg-white hover:-translate-y-0.5 transition-all duration-200"
-        style="clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);">View Our Work</a>
-      <a routerLink="/services" [queryParams]="{service: 'fleet'}"
-        class="flex items-center gap-2 text-rs-white no-underline font-secondary text-rs-ui tracking-[1px] font-bold uppercase opacity-65 hover:opacity-100 transition-all duration-200">
-        Get a Quote <span class="text-lg">→</span>
-      </a>
+
+    <!-- Interactive Row: Buttons (Left) & Compact Specialty Cards (Right) -->
+    <div class="flex flex-col xl:flex-row items-start xl:items-center justify-between gap-10 mt-12 w-full">
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-5 items-start sm:items-center flex-shrink-0">
+        <a routerLink="/portfolio"
+          class="inline-block bg-rs-yellow text-rs-black py-4 px-10 font-secondary text-rs-ui tracking-[1px] font-bold uppercase no-underline hover:bg-white hover:-translate-y-0.5 transition-all duration-200"
+          style="clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);">View Our Work</a>
+        <a (click)="triggerQuote()"
+          class="flex items-center gap-2 text-rs-white no-underline font-secondary text-rs-ui tracking-[1px] font-bold uppercase opacity-65 hover:opacity-100 transition-all duration-200 cursor-pointer">
+          Get a Quote <span class="text-lg">→</span>
+        </a>
+      </div>
+
+      <!-- Specialty Cards Row -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 flex-1 w-full xl:max-w-[950px]">
+        <div routerLink="/services" [queryParams]="{service: 'fleet'}"
+          class="bg-rs-gray/40 backdrop-blur-sm border border-rs-yellow/15 p-7 md:p-8 cursor-pointer hover:border-rs-yellow/50 hover:-translate-y-1 transition-all duration-300 relative group load-right delay-200">
+          <div class="absolute top-4 right-5 font-display text-[36px] text-rs-yellow/20 group-hover:text-rs-yellow/40">★
+          </div>
+          <div class="font-secondary text-[11px] tracking-[2px] text-rs-yellow uppercase font-bold mb-2">Vehicles</div>
+          <div
+            class="font-display text-xl md:text-2xl tracking-wide uppercase transition-colors group-hover:text-rs-yellow">
+            Fleet & Wraps</div>
+        </div>
+
+        <div routerLink="/services" [queryParams]="{service: 'wallgraphics'}"
+          class="bg-rs-gray/40 backdrop-blur-sm border border-rs-yellow/15 p-7 md:p-8 cursor-pointer hover:border-rs-yellow/50 hover:-translate-y-1 transition-all duration-300 relative group load-right delay-300">
+          <div class="absolute top-4 right-5 font-display text-[36px] text-rs-yellow/20 group-hover:text-rs-yellow/40">◆
+          </div>
+          <div class="font-secondary text-[11px] tracking-[2px] text-rs-yellow uppercase font-bold mb-2">Facilities
+          </div>
+          <div
+            class="font-display text-xl md:text-2xl tracking-wide uppercase transition-colors group-hover:text-rs-yellow">
+            Walls & Floors</div>
+        </div>
+
+        <div routerLink="/services" [queryParams]="{service: 'led-retrofit'}"
+          class="bg-rs-gray/40 backdrop-blur-sm border border-rs-yellow/15 p-7 md:p-8 cursor-pointer hover:border-rs-yellow/50 hover:-translate-y-1 transition-all duration-300 relative group load-right delay-400">
+          <div class="absolute top-4 right-5 font-display text-[36px] text-rs-yellow/20 group-hover:text-rs-yellow/40">✦
+          </div>
+          <div class="font-secondary text-[11px] tracking-[2px] text-rs-yellow uppercase font-bold mb-2">Signage</div>
+          <div
+            class="font-display text-xl md:text-2xl tracking-wide uppercase transition-colors group-hover:text-rs-yellow">
+            ADA & 3D Signs</div>
+        </div>
+      </div>
     </div>
   </div>
 
-  <div class="relative z-10 flex flex-col gap-4 items-stretch lg:items-end lg:pl-10 mt-16 lg:mt-0">
-    <div routerLink="/services" [queryParams]="{service: 'fleet'}"
-      class="w-full bg-rs-gray border border-rs-yellow/15 p-7 md:p-8 cursor-pointer hover:border-rs-yellow/50 lg:hover:-translate-x-1 transition-all duration-300 relative group load-right delay-200">
-      <div
-        class="absolute top-5 right-5 font-display text-[40px] text-rs-yellow/15 leading-none transition-colors group-hover:text-rs-yellow/30">
-        ★</div>
-      <div class="font-secondary text-rs-tiny tracking-[2px] text-rs-yellow uppercase font-bold mb-2">Vehicles
-      </div>
-      <div class="font-display text-2xl tracking-wide uppercase transition-colors group-hover:text-rs-yellow">Fleet &
-        Car Wraps</div>
-    </div>
-    <div routerLink="/services" [queryParams]="{service: 'wallgraphics'}"
-      class="w-full bg-rs-gray border border-rs-yellow/15 p-7 md:p-8 cursor-pointer hover:border-rs-yellow/50 lg:hover:-translate-x-1 transition-all duration-300 relative group lg:ml-8 load-right delay-300">
-      <div
-        class="absolute top-5 right-5 font-display text-[40px] text-rs-yellow/15 leading-none transition-colors group-hover:text-rs-yellow/30">
-        ◆</div>
-      <div class="font-secondary text-rs-tiny tracking-[2px] text-rs-yellow uppercase font-bold mb-2">Facilities
-      </div>
-      <div class="font-display text-2xl tracking-wide uppercase transition-colors group-hover:text-rs-yellow">Walls,
-        Windows & Floors</div>
-    </div>
-    <div routerLink="/services" [queryParams]="{service: 'led-retrofit'}"
-      class="w-full bg-rs-gray border border-rs-yellow/15 p-7 md:p-8 cursor-pointer hover:border-rs-yellow/50 lg:hover:-translate-x-1 transition-all duration-300 relative group load-right delay-400">
-      <div
-        class="absolute top-5 right-5 font-display text-[40px] text-rs-yellow/15 leading-none transition-colors group-hover:text-rs-yellow/30">
-        ✦</div>
-      <div class="font-secondary text-rs-tiny tracking-[2px] text-rs-yellow uppercase font-bold mb-2">Signage</div>
-      <div class="font-display text-2xl tracking-wide uppercase transition-colors group-hover:text-rs-yellow">ADA Signs
-        & Dimensional</div>
-    </div>
-  </div>
 
-  <div
-    class="absolute bottom-[40px] left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 font-secondary text-rs-tiny tracking-[3px] opacity-30 uppercase font-bold load-up delay-500">
-    Scroll
-    <div class="w-px h-8 bg-rs-white animate-pulse"></div>
-  </div>
 </section>
